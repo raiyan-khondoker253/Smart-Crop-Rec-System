@@ -1,0 +1,53 @@
+
+# Compiled programs
+SmartCrop
+AdminSetup
+main
+*.o
+*.out
+*.exe
+
+# Private user information
+users.dat
+users.dat.tmp*
+
+# Locally generated crop database
+crops.dat
+crops.dat.tmp*
+
+# Local input and output
+input.txt
+output.txt
+
+# macOS files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Secrets
+.env
+.env.*
+*.key
+# Per-user data (history and favorites)
+history.dat
+history.dat.tmp*
+favorites.dat
+favorites.dat.tmp*
+
+# ---- Extended platform ----
+build/
+platform_tests
+logs/
+backups/
+# Per-user platform data (marketplace contacts, reminders, saved plans, prices)
+data/app/*.json
+data/app/*.json.bak
+data/app/*.json.tmp
+
+# Backup source files
+*.backup
+
+# Temporary files
+*.tmp
+

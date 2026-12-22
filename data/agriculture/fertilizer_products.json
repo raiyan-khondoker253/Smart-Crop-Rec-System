@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Urea",
+    "name_bn": "ইউরিয়া",
+    "nutrients": {
+      "N": 46
+    },
+    "purpose": "Nitrogen - leaf and tiller growth, green colour. Split applications reduce losses.",
+    "quality": "verified",
+    "source": "Standard product grade (46-0-0)"
+  },
+  {
+    "name": "TSP",
+    "name_bn": "টিএসপি",
+    "nutrients": {
+      "P": 20,
+      "Ca": 13
+    },
+    "purpose": "Phosphorus - root development, early growth, flowering. Applied basal.",
+    "quality": "verified",
+    "source": "Triple superphosphate ~46% P2O5 (~20% P)"
+  },
+  {
+    "name": "DAP",
+    "name_bn": "ডিএপি",
+    "nutrients": {
+      "N": 18,
+      "P": 20
+    },
+    "purpose": "Nitrogen + phosphorus; if DAP replaces TSP, reduce urea accordingly.",
+    "quality": "verified",
+    "source": "Diammonium phosphate 18-46-0 (~20% P)"
+  },
+  {
+    "name": "MoP",
+    "name_bn": "এমওপি",
+    "nutrients": {
+      "K": 50
+    },
+    "purpose": "Potassium - stem strength, disease tolerance, grain/tuber filling.",
+    "quality": "verified",
+    "source": "Muriate of potash ~60% K2O (~50% K)"
+  },
+  {
+    "name": "Gypsum",
+    "name_bn": "জিপসাম",
+    "nutrients": {
+      "S": 18,
+      "Ca": 23
+    },
+    "purpose": "Sulphur and calcium - important for oilseeds and rice.",
+    "quality": "verified",
+    "source": "Calcium sulphate dihydrate (~18% S)"
+  },
+  {
+    "name": "Zinc sulphate",
+    "name_bn": "জিংক সালফেট",
+    "nutrients": {
+      "Zn": 21
+    },
+    "purpose": "Zinc - corrects zinc deficiency common in rice soils.",
+    "quality": "verified",
+    "source": "Heptahydrate ~21% Zn (monohydrate ~36% Zn - check bag)"
+  },
+  {
+    "name": "Boric acid",
+    "name_bn": "বরিক এসিড",
+    "nutrients": {
+      "B": 17
+    },
+    "purpose": "Boron - flowering, seed set; important for mustard, cauliflower, vegetables.",
+    "quality": "verified",
+    "source": "H3BO3 ~17% B"
+  },
+  {
+    "name": "Compost / Cow dung",
+    "name_bn": "কম্পোস্ট / গোবর",
+    "nutrients": {},
+    "purpose": "Organic matter - improves soil structure, water holding and microbial life; nutrient content varies.",
+    "quality": "verified",
+    "source": "General soil science"
+  }
+]

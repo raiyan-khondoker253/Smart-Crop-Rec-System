@@ -1,0 +1,3266 @@
+[
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": null,
+    "seed_rate_kg_per_ha": [
+      25,
+      30
+    ],
+    "critical_irrigation": [
+      {
+        "day": 50,
+        "label": "Panicle initiation - do not let field dry"
+      },
+      {
+        "day": 75,
+        "label": "Flowering - keep standing water"
+      }
+    ],
+    "id": "RICE_BORO",
+    "crop_db_name": "Rice",
+    "name_en": "Rice (Boro)",
+    "name_bn": "বোরো ধান",
+    "category": "Cereal",
+    "seasons": [
+      "Rabi"
+    ],
+    "soil_types": [
+      "Clay",
+      "Clay Loam",
+      "Silty Clay Loam"
+    ],
+    "temperature": "Seedbed cold injury below ~15 C; grows well about 20-35 C",
+    "rainfall": "Dry-season crop; almost fully irrigated",
+    "water_demand": "very_high",
+    "water_requirement": "Highest irrigation demand of all Bangladesh field crops. Keep 2-5 cm standing water after recovery; Alternate Wetting and Drying (AWD) saves water.",
+    "seed_selection": "Certified BRRI/BINA seed of a recommended Boro variety; float test in salt/water to remove light seed; soak 24 h and incubate 48 h before seedbed sowing.",
+    "land_preparation": "Puddle by 2-3 ploughings and laddering; level well so water stands evenly.",
+    "sowing_method": "Raise seedlings in a wet seedbed; transplant 35-45 day old seedlings, 2-3 per hill, about 20 x 15 cm.",
+    "anchor": "transplanting",
+    "sowing_window": {
+      "start": [
+        11,
+        15
+      ],
+      "end": [
+        12,
+        15
+      ]
+    },
+    "transplant_window": {
+      "start": [
+        12,
+        15
+      ],
+      "end": [
+        2,
+        5
+      ]
+    },
+    "duration_days": [
+      100,
+      120
+    ],
+    "duration_note": "Days from transplanting to maturity; whole crop incl. seedbed about 140-160 days depending on variety.",
+    "irrigation": "Keep 2-5 cm water from recovery to dough stage; AWD: re-flood when water drops about 15 cm below soil surface (use a perforated pipe). Never let field dry at flowering. Drain 10-15 days before harvest.",
+    "growth_stages": [
+      {
+        "name": "Seedling recovery",
+        "name_bn": "চারা প্রতিষ্ঠা",
+        "start_day": 0,
+        "end_day": 10
+      },
+      {
+        "name": "Tillering",
+        "name_bn": "কুশি গজানো",
+        "start_day": 10,
+        "end_day": 45
+      },
+      {
+        "name": "Panicle initiation / booting",
+        "name_bn": "কাইচথোড়",
+        "start_day": 45,
+        "end_day": 70
+      },
+      {
+        "name": "Flowering",
+        "name_bn": "ফুল আসা",
+        "start_day": 70,
+        "end_day": 85
+      },
+      {
+        "name": "Grain filling",
+        "name_bn": "দানা পুষ্ট হওয়া",
+        "start_day": 85,
+        "end_day": 105
+      },
+      {
+        "name": "Maturity",
+        "name_bn": "পরিপক্বতা",
+        "start_day": 105,
+        "end_day": 120
+      }
+    ],
+    "tasks": [
+      {
+        "day": -40,
+        "type": "seed_prep",
+        "title": "Seed soaking, incubation and seedbed sowing (approx. 35-45 days before transplanting)"
+      },
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Transplant seedlings"
+      },
+      {
+        "day": 0,
+        "type": "fertilizer",
+        "title": "Basal fertilizer at final land preparation (TSP, MoP, Gypsum, ZnSO4)"
+      },
+      {
+        "day": 15,
+        "type": "fertilizer",
+        "title": "Urea top-dress 1 of 3 (early tillering) - timing estimated"
+      },
+      {
+        "day": 15,
+        "type": "monitoring",
+        "title": "Weed and pest check (stem borer, leaf folder)"
+      },
+      {
+        "day": 30,
+        "type": "fertilizer",
+        "title": "Urea top-dress 2 of 3 (active tillering) - timing estimated"
+      },
+      {
+        "day": 45,
+        "type": "fertilizer",
+        "title": "Urea top-dress 3 of 3 (5-7 days before panicle initiation) - timing estimated"
+      },
+      {
+        "day": 45,
+        "type": "monitoring",
+        "title": "Check for blast, sheath blight and brown planthopper"
+      },
+      {
+        "day": 75,
+        "type": "monitoring",
+        "title": "Flowering: keep water standing; check neck blast"
+      },
+      {
+        "day": 100,
+        "type": "irrigation",
+        "title": "Stop irrigation / drain field about 10-15 days before harvest"
+      },
+      {
+        "day": 110,
+        "type": "harvest",
+        "title": "Harvest when ~80-85% of grains are straw-coloured"
+      }
+    ],
+    "pests_diseases": [
+      "Blast",
+      "Bacterial leaf blight",
+      "Sheath blight",
+      "Brown planthopper",
+      "Stem borer",
+      "Rice hispa"
+    ],
+    "harvest": "Harvest when 80-85% of the panicle grains turn straw coloured (Baishakh-Jaishtha, Apr-May).",
+    "yield_t_ha": [
+      5.0,
+      7.5
+    ],
+    "yield_note": "Paddy yield of modern varieties under good management; farm average is lower.",
+    "storage": "Dry paddy to ~12% moisture (grain cracks between teeth) before storage in clean, airtight containers.",
+    "fertilizer_guide": "FERT_RICE_BORO"
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": null,
+    "seed_rate_kg_per_ha": [
+      25,
+      30
+    ],
+    "critical_irrigation": [
+      {
+        "day": 45,
+        "label": "Panicle initiation"
+      },
+      {
+        "day": 65,
+        "label": "Flowering"
+      }
+    ],
+    "id": "RICE_AMAN",
+    "crop_db_name": "Rice",
+    "name_en": "Rice (T. Aman)",
+    "name_bn": "আমন ধান",
+    "category": "Cereal",
+    "seasons": [
+      "Kharif-II"
+    ],
+    "soil_types": [
+      "Clay",
+      "Clay Loam",
+      "Silty Clay Loam"
+    ],
+    "temperature": "Monsoon crop; about 20-35 C",
+    "rainfall": "Mainly rain-fed; supplementary irrigation in dry spells",
+    "water_demand": "high",
+    "water_requirement": "Largely met by monsoon rain; give supplementary irrigation in dry spells, especially at flowering in Sept-Oct.",
+    "seed_selection": "Certified seed of a recommended T. Aman variety for your land type (flood-tolerant 'Sub1' varieties for flash-flood areas, short-duration ones before Rabi crops).",
+    "land_preparation": "Puddle and level; repair bunds to hold rain water.",
+    "sowing_method": "Seedbed in Asar (late Jun-Jul); transplant 25-30 day old seedlings, 2-3 per hill.",
+    "anchor": "transplanting",
+    "sowing_window": {
+      "start": [
+        6,
+        15
+      ],
+      "end": [
+        7,
+        31
+      ]
+    },
+    "transplant_window": {
+      "start": [
+        7,
+        15
+      ],
+      "end": [
+        8,
+        31
+      ]
+    },
+    "duration_days": [
+      90,
+      110
+    ],
+    "duration_note": "Days from transplanting to maturity; total about 115-145 days by variety.",
+    "irrigation": "Keep 2-5 cm water where possible; supplementary irrigation during drought, especially from panicle initiation to flowering.",
+    "growth_stages": [
+      {
+        "name": "Seedling recovery",
+        "name_bn": "চারা প্রতিষ্ঠা",
+        "start_day": 0,
+        "end_day": 10
+      },
+      {
+        "name": "Tillering",
+        "name_bn": "কুশি গজানো",
+        "start_day": 10,
+        "end_day": 40
+      },
+      {
+        "name": "Panicle initiation / booting",
+        "name_bn": "কাইচথোড়",
+        "start_day": 40,
+        "end_day": 60
+      },
+      {
+        "name": "Flowering",
+        "name_bn": "ফুল আসা",
+        "start_day": 60,
+        "end_day": 75
+      },
+      {
+        "name": "Grain filling",
+        "name_bn": "দানা পুষ্ট হওয়া",
+        "start_day": 75,
+        "end_day": 95
+      },
+      {
+        "name": "Maturity",
+        "name_bn": "পরিপক্বতা",
+        "start_day": 95,
+        "end_day": 110
+      }
+    ],
+    "tasks": [
+      {
+        "day": -28,
+        "type": "seed_prep",
+        "title": "Seedbed sowing (about 25-30 days before transplanting)"
+      },
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Transplant seedlings"
+      },
+      {
+        "day": 0,
+        "type": "fertilizer",
+        "title": "Basal fertilizer (TSP, MoP, Gypsum, ZnSO4)"
+      },
+      {
+        "day": 15,
+        "type": "fertilizer",
+        "title": "Urea top-dress split 1 - timing estimated"
+      },
+      {
+        "day": 30,
+        "type": "fertilizer",
+        "title": "Urea top-dress split 2 - timing estimated"
+      },
+      {
+        "day": 40,
+        "type": "fertilizer",
+        "title": "Urea top-dress split 3 - timing estimated"
+      },
+      {
+        "day": 30,
+        "type": "monitoring",
+        "title": "Check BLB, sheath blight, stem borer"
+      },
+      {
+        "day": 60,
+        "type": "monitoring",
+        "title": "Flowering: protect from drought"
+      },
+      {
+        "day": 100,
+        "type": "harvest",
+        "title": "Harvest when ~80% grains are mature"
+      }
+    ],
+    "pests_diseases": [
+      "Bacterial leaf blight",
+      "Sheath blight",
+      "Blast",
+      "Stem borer",
+      "Brown planthopper"
+    ],
+    "harvest": "Kartik-Agrahayan (Nov-Dec), when ~80% of grains are mature.",
+    "yield_t_ha": [
+      4.0,
+      5.5
+    ],
+    "yield_note": "Modern T. Aman varieties under good management.",
+    "storage": "Dry to ~12% moisture before storage.",
+    "fertilizer_guide": "FERT_RICE_AMAN"
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": null,
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [
+      {
+        "day": 50,
+        "label": "Panicle initiation"
+      },
+      {
+        "day": 70,
+        "label": "Flowering"
+      }
+    ],
+    "id": "RICE_AUS",
+    "crop_db_name": "Rice",
+    "name_en": "Rice (Aus)",
+    "name_bn": "আউশ ধান",
+    "category": "Cereal",
+    "seasons": [
+      "Kharif-I"
+    ],
+    "soil_types": [
+      "Clay Loam",
+      "Loam",
+      "Silty Clay Loam"
+    ],
+    "temperature": "Hot pre-monsoon; about 25-35 C",
+    "rainfall": "Pre-monsoon showers; supplementary irrigation at start",
+    "water_demand": "high",
+    "water_requirement": "Early growth often needs supplementary irrigation; monsoon rain covers later stages.",
+    "seed_selection": "Certified seed of a recommended Aus variety (direct-seeded or transplanted types).",
+    "land_preparation": "Dry ploughing for direct seeding; puddling for transplanted Aus.",
+    "sowing_method": "Direct seeding in lines or broadcast (Mar-Apr), or transplant 20-25 day seedlings.",
+    "anchor": "sowing",
+    "sowing_window": {
+      "start": [
+        3,
+        15
+      ],
+      "end": [
+        4,
+        30
+      ]
+    },
+    "duration_days": [
+      95,
+      115
+    ],
+    "irrigation": "Supplementary irrigation in dry spells, especially at panicle initiation and flowering.",
+    "growth_stages": [
+      {
+        "name": "Establishment",
+        "name_bn": "প্রতিষ্ঠা",
+        "start_day": 0,
+        "end_day": 20
+      },
+      {
+        "name": "Tillering",
+        "name_bn": "কুশি গজানো",
+        "start_day": 20,
+        "end_day": 50
+      },
+      {
+        "name": "Reproductive",
+        "name_bn": "প্রজনন পর্যায়",
+        "start_day": 50,
+        "end_day": 80
+      },
+      {
+        "name": "Ripening",
+        "name_bn": "পাকা",
+        "start_day": 80,
+        "end_day": 110
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Sow seed / transplant"
+      },
+      {
+        "day": 0,
+        "type": "fertilizer",
+        "title": "Basal fertilizer at final land preparation"
+      },
+      {
+        "day": 20,
+        "type": "monitoring",
+        "title": "Weeding (critical for direct-seeded Aus)"
+      },
+      {
+        "day": 25,
+        "type": "fertilizer",
+        "title": "First urea top-dress - timing estimated"
+      },
+      {
+        "day": 45,
+        "type": "fertilizer",
+        "title": "Second urea top-dress - timing estimated"
+      },
+      {
+        "day": 105,
+        "type": "harvest",
+        "title": "Harvest (Jul-Aug)"
+      }
+    ],
+    "pests_diseases": [
+      "Stem borer",
+      "Bacterial leaf blight",
+      "Weeds (direct-seeded)"
+    ],
+    "harvest": "Srabon (Jul-Aug).",
+    "yield_t_ha": [
+      3.0,
+      4.5
+    ],
+    "storage": "Dry quickly - harvest coincides with rainy season."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": null,
+    "seed_rate_kg_per_ha": [
+      120,
+      120
+    ],
+    "critical_irrigation": [
+      {
+        "day": 19,
+        "label": "Crown Root Initiation (CRI) - most critical"
+      },
+      {
+        "day": 52,
+        "label": "Booting / heading"
+      },
+      {
+        "day": 77,
+        "label": "Grain filling"
+      }
+    ],
+    "id": "WHEAT",
+    "crop_db_name": "Wheat",
+    "name_en": "Wheat",
+    "name_bn": "গম",
+    "category": "Cereal",
+    "seasons": [
+      "Rabi"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam",
+      "Clay Loam"
+    ],
+    "temperature": "Needs cool weather; heat during grain filling (above ~30 C) reduces yield - hence timely sowing",
+    "rainfall": "Low rainfall season; irrigated or residual-moisture crop",
+    "water_demand": "medium",
+    "water_requirement": "Water requirement is only about 25-33% of Boro rice (BARI 1990, as cited in Bangladesh J. Agril. Res.).",
+    "seed_selection": "Certified BWMRI/BARI wheat seed; treat seed with a registered seed-treating fungicide per label; blast-tolerant varieties in blast-prone districts.",
+    "land_preparation": "3-4 ploughings to fine tilth; good drainage.",
+    "sowing_method": "Line sowing (about 20 cm rows) or broadcasting; optimum sowing mid to end November.",
+    "anchor": "sowing",
+    "sowing_window": {
+      "start": [
+        11,
+        15
+      ],
+      "end": [
+        11,
+        30
+      ]
+    },
+    "duration_days": [
+      100,
+      110
+    ],
+    "irrigation": "Commonly advised 3 irrigations: crown root initiation (17-21 days after sowing), booting/heading (~50-55 DAS) and grain filling (~75-80 DAS). The CRI irrigation is the most important.",
+    "growth_stages": [
+      {
+        "name": "Germination",
+        "name_bn": "অঙ্কুরোদগম",
+        "start_day": 0,
+        "end_day": 10
+      },
+      {
+        "name": "Crown root initiation & tillering",
+        "name_bn": "মুকুট শিকড় ও কুশি",
+        "start_day": 10,
+        "end_day": 45
+      },
+      {
+        "name": "Booting / heading",
+        "name_bn": "থোড় ও শীষ",
+        "start_day": 45,
+        "end_day": 65
+      },
+      {
+        "name": "Flowering & grain filling",
+        "name_bn": "ফুল ও দানা পুষ্টি",
+        "start_day": 65,
+        "end_day": 95
+      },
+      {
+        "name": "Maturity",
+        "name_bn": "পরিপক্বতা",
+        "start_day": 95,
+        "end_day": 110
+      }
+    ],
+    "tasks": [
+      {
+        "day": -3,
+        "type": "seed_prep",
+        "title": "Seed treatment and final land preparation"
+      },
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Sow wheat (line sowing)"
+      },
+      {
+        "day": 0,
+        "type": "fertilizer",
+        "title": "Basal fertilizer (see fertilizer module - sources conflict)"
+      },
+      {
+        "day": 19,
+        "type": "irrigation",
+        "title": "Irrigation 1 at CRI stage (17-21 DAS)"
+      },
+      {
+        "day": 20,
+        "type": "fertilizer",
+        "title": "Urea top-dress with/after CRI irrigation - timing estimated"
+      },
+      {
+        "day": 30,
+        "type": "monitoring",
+        "title": "Weeding; check for leaf blight"
+      },
+      {
+        "day": 52,
+        "type": "irrigation",
+        "title": "Irrigation 2 at booting/heading"
+      },
+      {
+        "day": 55,
+        "type": "monitoring",
+        "title": "Watch for wheat blast at heading (warm humid weather)"
+      },
+      {
+        "day": 77,
+        "type": "irrigation",
+        "title": "Irrigation 3 at grain filling"
+      },
+      {
+        "day": 105,
+        "type": "harvest",
+        "title": "Harvest when spikes and straw turn golden"
+      }
+    ],
+    "pests_diseases": [
+      "Wheat blast",
+      "Leaf rust",
+      "Bipolaris leaf blight (spot blotch)",
+      "Aphid"
+    ],
+    "harvest": "Falgun-Chaitra (Mar) when straw and spikes turn golden.",
+    "yield_t_ha": [
+      3.0,
+      4.5
+    ],
+    "storage": "Dry grain to ~12% moisture; airtight storage to avoid weevils.",
+    "fertilizer_guide": "FERT_WHEAT"
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": null,
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [
+      {
+        "day": 30,
+        "label": "Knee-high / vegetative"
+      },
+      {
+        "day": 75,
+        "label": "Tasselling-silking (most critical)"
+      },
+      {
+        "day": 100,
+        "label": "Grain filling"
+      }
+    ],
+    "id": "MAIZE",
+    "crop_db_name": "Maize",
+    "name_en": "Maize",
+    "name_bn": "ভুট্টা",
+    "category": "Cereal",
+    "seasons": [
+      "Rabi",
+      "Kharif-I"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam",
+      "Clay Loam"
+    ],
+    "temperature": "About 18-34 C",
+    "rainfall": "Rabi maize is irrigated; Kharif maize rain-fed",
+    "water_demand": "medium",
+    "water_requirement": "Sensitive to water stress at tasselling/silking and to waterlogging at all stages.",
+    "seed_selection": "Fresh hybrid seed every season (saved hybrid seed loses yield).",
+    "land_preparation": "Deep ploughing; fine tilth; drainage channels.",
+    "sowing_method": "Line sowing about 60-75 x 20-25 cm, 1 seed per hill.",
+    "anchor": "sowing",
+    "sowing_window": {
+      "start": [
+        11,
+        1
+      ],
+      "end": [
+        12,
+        15
+      ]
+    },
+    "duration_days": [
+      140,
+      150
+    ],
+    "duration_note": "Rabi maize; Kharif maize matures sooner (about 95-110 days).",
+    "irrigation": "Irrigate at ~knee-high stage, tasselling/silking and grain filling; avoid waterlogging.",
+    "growth_stages": [
+      {
+        "name": "Emergence",
+        "name_bn": "অঙ্কুরোদগম",
+        "start_day": 0,
+        "end_day": 10
+      },
+      {
+        "name": "Vegetative",
+        "name_bn": "অঙ্গজ বৃদ্ধি",
+        "start_day": 10,
+        "end_day": 70
+      },
+      {
+        "name": "Tasselling & silking",
+        "name_bn": "মোচা ও সিল্ক",
+        "start_day": 70,
+        "end_day": 90
+      },
+      {
+        "name": "Grain filling",
+        "name_bn": "দানা পুষ্টি",
+        "start_day": 90,
+        "end_day": 130
+      },
+      {
+        "name": "Maturity",
+        "name_bn": "পরিপক্বতা",
+        "start_day": 130,
+        "end_day": 150
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Sow maize"
+      },
+      {
+        "day": 0,
+        "type": "fertilizer",
+        "title": "Basal fertilizer"
+      },
+      {
+        "day": 30,
+        "type": "irrigation",
+        "title": "Irrigation (knee-high stage)"
+      },
+      {
+        "day": 30,
+        "type": "monitoring",
+        "title": "Check fall armyworm in whorls"
+      },
+      {
+        "day": 35,
+        "type": "fertilizer",
+        "title": "Urea side-dressing - timing estimated"
+      },
+      {
+        "day": 75,
+        "type": "irrigation",
+        "title": "Irrigation at tasselling/silking"
+      },
+      {
+        "day": 100,
+        "type": "irrigation",
+        "title": "Irrigation at grain filling"
+      },
+      {
+        "day": 145,
+        "type": "harvest",
+        "title": "Harvest when husks dry and black layer forms"
+      }
+    ],
+    "pests_diseases": [
+      "Fall armyworm",
+      "Turcicum leaf blight",
+      "Stem rot",
+      "Cob borer"
+    ],
+    "harvest": "Chaitra-Baishakh (Apr-May) for Rabi maize when husks dry.",
+    "yield_t_ha": [
+      7.0,
+      10.0
+    ],
+    "yield_note": "Hybrid maize under good management.",
+    "storage": "Dry grain to ~12-13% moisture; protect from aflatoxin moulds."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 0.15,
+      "container_litres": 25,
+      "space_types": [
+        "rooftop",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "Grow bags of ~25 L; use certified seed tubers.",
+      "quality": "estimate",
+      "yield_kg_per_plant": [
+        0.4,
+        0.8
+      ]
+    },
+    "seed_rate_kg_per_ha": [
+      1500,
+      2000
+    ],
+    "critical_irrigation": [
+      {
+        "day": 22,
+        "label": "Stolon initiation (20-25 DAP)"
+      },
+      {
+        "day": 42,
+        "label": "Tuber initiation (40-45 DAP)"
+      },
+      {
+        "day": 62,
+        "label": "Tuber bulking (60-65 DAP)"
+      }
+    ],
+    "id": "POTATO",
+    "crop_db_name": "Potato",
+    "name_en": "Potato",
+    "name_bn": "আলু",
+    "category": "Tuber",
+    "seasons": [
+      "Rabi"
+    ],
+    "soil_types": [
+      "Sandy Loam",
+      "Loam"
+    ],
+    "temperature": "Cool nights favour tuber formation; about 15-25 C",
+    "rainfall": "Dry season; irrigated",
+    "water_demand": "medium",
+    "water_requirement": "Frequent light irrigations; avoid waterlogging (tuber rot).",
+    "seed_selection": "Certified disease-free seed tubers (BADC/BARI); medium tubers about 30-50 g; 1.5-2.0 t seed per hectare.",
+    "land_preparation": "Deep, friable soil; 4-5 ploughings; ridges/furrows.",
+    "sowing_method": "Plant whole tubers about 60 x 25 cm (cut tubers about 45 x 15 cm); earth up at top-dress time.",
+    "anchor": "planting",
+    "sowing_window": {
+      "start": [
+        11,
+        15
+      ],
+      "end": [
+        11,
+        30
+      ]
+    },
+    "duration_days": [
+      90,
+      100
+    ],
+    "irrigation": "BARI guidance cited in Bangladesh J. Agril. Res.: irrigate within 20-25 days and 40-45 days of planting; further irrigation around 60-65 days is commonly advised. Stop about 10 days before harvest.",
+    "growth_stages": [
+      {
+        "name": "Sprouting & emergence",
+        "name_bn": "অঙ্কুরোদগম",
+        "start_day": 0,
+        "end_day": 20
+      },
+      {
+        "name": "Vegetative / stolon",
+        "name_bn": "অঙ্গজ বৃদ্ধি",
+        "start_day": 20,
+        "end_day": 40
+      },
+      {
+        "name": "Tuber initiation",
+        "name_bn": "কন্দ গঠন শুরু",
+        "start_day": 40,
+        "end_day": 55
+      },
+      {
+        "name": "Tuber bulking",
+        "name_bn": "কন্দ বৃদ্ধি",
+        "start_day": 55,
+        "end_day": 85
+      },
+      {
+        "name": "Maturity / haulm killing",
+        "name_bn": "পরিপক্বতা",
+        "start_day": 85,
+        "end_day": 100
+      }
+    ],
+    "tasks": [
+      {
+        "day": -2,
+        "type": "seed_prep",
+        "title": "Prepare sprouted seed tubers; final land preparation"
+      },
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Plant seed tubers"
+      },
+      {
+        "day": 0,
+        "type": "fertilizer",
+        "title": "Basal: cow dung, TSP, MoP, gypsum, ZnSO4, boron and half urea"
+      },
+      {
+        "day": 22,
+        "type": "irrigation",
+        "title": "Irrigation 1 (20-25 DAP)"
+      },
+      {
+        "day": 33,
+        "type": "fertilizer",
+        "title": "Remaining half urea + earthing up (32-35 DAP)"
+      },
+      {
+        "day": 35,
+        "type": "monitoring",
+        "title": "Late blight watch in foggy/cold weather"
+      },
+      {
+        "day": 42,
+        "type": "irrigation",
+        "title": "Irrigation 2 (40-45 DAP)"
+      },
+      {
+        "day": 62,
+        "type": "irrigation",
+        "title": "Irrigation 3 (60-65 DAP) - estimated"
+      },
+      {
+        "day": 85,
+        "type": "irrigation",
+        "title": "Stop irrigation; cut haulms about 7-10 days before harvest"
+      },
+      {
+        "day": 95,
+        "type": "harvest",
+        "title": "Harvest in dry weather; cure tubers in shade"
+      }
+    ],
+    "pests_diseases": [
+      "Late blight",
+      "Common scab",
+      "Aphid (virus vector)",
+      "Cutworm",
+      "Bacterial wilt"
+    ],
+    "harvest": "Falgun (Feb-Mar), 90-100 days after planting.",
+    "yield_t_ha": [
+      25.0,
+      35.0
+    ],
+    "storage": "Cure in shade 7-10 days, sort damaged tubers; store in cold storage or well-ventilated dark place.",
+    "fertilizer_guide": "FERT_POTATO"
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": null,
+    "seed_rate_kg_per_ha": [
+      8,
+      10
+    ],
+    "critical_irrigation": [
+      {
+        "day": 27,
+        "label": "Pre-flowering"
+      },
+      {
+        "day": 52,
+        "label": "Siliqua formation"
+      }
+    ],
+    "id": "MUSTARD",
+    "crop_db_name": "Mustard",
+    "name_en": "Mustard",
+    "name_bn": "সরিষা",
+    "category": "Oilseed",
+    "seasons": [
+      "Rabi"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam",
+      "Clay Loam"
+    ],
+    "temperature": "Cool dry weather; about 15-25 C",
+    "rainfall": "Low; residual moisture",
+    "water_demand": "low",
+    "water_requirement": "Often grown on residual moisture; 1-2 irrigations improve yield.",
+    "seed_selection": "Short-duration varieties (e.g. BARI Sarisha-14) fit between T. Aman and Boro.",
+    "land_preparation": "Fine tilth with 3-4 ploughings.",
+    "sowing_method": "Broadcast or line sowing (about 30 cm rows).",
+    "anchor": "sowing",
+    "sowing_window": {
+      "start": [
+        10,
+        15
+      ],
+      "end": [
+        11,
+        15
+      ]
+    },
+    "duration_days": [
+      80,
+      95
+    ],
+    "irrigation": "If soil is dry: irrigate before flowering (about 25-30 DAS) and at siliqua (pod) formation (about 50-55 DAS).",
+    "growth_stages": [
+      {
+        "name": "Emergence & rosette",
+        "name_bn": "অঙ্কুরোদগম",
+        "start_day": 0,
+        "end_day": 25
+      },
+      {
+        "name": "Flowering",
+        "name_bn": "ফুল আসা",
+        "start_day": 25,
+        "end_day": 50
+      },
+      {
+        "name": "Siliqua formation & filling",
+        "name_bn": "শুঁটি গঠন",
+        "start_day": 50,
+        "end_day": 75
+      },
+      {
+        "name": "Maturity",
+        "name_bn": "পরিপক্বতা",
+        "start_day": 75,
+        "end_day": 95
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Sow mustard"
+      },
+      {
+        "day": 0,
+        "type": "fertilizer",
+        "title": "Basal: half urea + all other fertilizers"
+      },
+      {
+        "day": 15,
+        "type": "monitoring",
+        "title": "Thin plants and weed"
+      },
+      {
+        "day": 27,
+        "type": "irrigation",
+        "title": "Irrigation before flowering (if dry)"
+      },
+      {
+        "day": 30,
+        "type": "fertilizer",
+        "title": "Top-dress remaining half urea (~30 DAS)"
+      },
+      {
+        "day": 35,
+        "type": "monitoring",
+        "title": "Check aphids and Alternaria blight"
+      },
+      {
+        "day": 52,
+        "type": "irrigation",
+        "title": "Irrigation at pod formation (if dry)"
+      },
+      {
+        "day": 85,
+        "type": "harvest",
+        "title": "Harvest when ~80% of pods turn straw coloured"
+      }
+    ],
+    "pests_diseases": [
+      "Aphid",
+      "Alternaria blight",
+      "Sclerotinia stem rot"
+    ],
+    "harvest": "Poush-Magh (Jan-Feb) when ~80% pods turn yellow.",
+    "yield_t_ha": [
+      1.2,
+      2.0
+    ],
+    "storage": "Dry seed well (~8% moisture); store airtight.",
+    "fertilizer_guide": "FERT_MUSTARD"
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": null,
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [
+      {
+        "day": 45,
+        "label": "Pre-flowering (only if very dry)"
+      }
+    ],
+    "id": "LENTIL",
+    "crop_db_name": "Lentil",
+    "name_en": "Lentil",
+    "name_bn": "মসুর",
+    "category": "Pulse",
+    "seasons": [
+      "Rabi"
+    ],
+    "soil_types": [
+      "Loam",
+      "Clay Loam",
+      "Sandy Loam"
+    ],
+    "temperature": "Cool season; about 15-25 C",
+    "rainfall": "Residual moisture crop",
+    "water_demand": "low",
+    "water_requirement": "Usually rain-fed on residual moisture; one light irrigation may help in very dry soil; avoid waterlogging.",
+    "seed_selection": "BARI Masur varieties tolerant of Stemphylium blight; seed inoculation with Rhizobium where available.",
+    "land_preparation": "2-3 ploughings; good drainage.",
+    "sowing_method": "Broadcast or line sowing (about 30 cm rows).",
+    "anchor": "sowing",
+    "sowing_window": {
+      "start": [
+        10,
+        25
+      ],
+      "end": [
+        11,
+        15
+      ]
+    },
+    "duration_days": [
+      100,
+      110
+    ],
+    "irrigation": "Mostly rain-fed; light irrigation only when soil is very dry before flowering.",
+    "growth_stages": [
+      {
+        "name": "Vegetative",
+        "name_bn": "অঙ্গজ বৃদ্ধি",
+        "start_day": 0,
+        "end_day": 45
+      },
+      {
+        "name": "Flowering",
+        "name_bn": "ফুল আসা",
+        "start_day": 45,
+        "end_day": 70
+      },
+      {
+        "name": "Pod filling",
+        "name_bn": "শুঁটি পুষ্টি",
+        "start_day": 70,
+        "end_day": 95
+      },
+      {
+        "name": "Maturity",
+        "name_bn": "পরিপক্বতা",
+        "start_day": 95,
+        "end_day": 110
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Sow lentil"
+      },
+      {
+        "day": 0,
+        "type": "fertilizer",
+        "title": "Basal fertilizer (no verified dose in app)"
+      },
+      {
+        "day": 25,
+        "type": "monitoring",
+        "title": "Weeding"
+      },
+      {
+        "day": 50,
+        "type": "monitoring",
+        "title": "Check Stemphylium blight and rust in foggy weather"
+      },
+      {
+        "day": 105,
+        "type": "harvest",
+        "title": "Harvest when pods turn brown"
+      }
+    ],
+    "pests_diseases": [
+      "Stemphylium blight",
+      "Rust",
+      "Foot and root rot",
+      "Pod borer"
+    ],
+    "harvest": "Falgun (Feb-Mar).",
+    "yield_t_ha": [
+      1.2,
+      2.0
+    ],
+    "storage": "Dry well; store airtight against pulse beetle."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": null,
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [
+      {
+        "day": 30,
+        "label": "Flowering (if dry)"
+      }
+    ],
+    "id": "MUNGBEAN",
+    "crop_db_name": "Mung Bean",
+    "name_en": "Mung bean",
+    "name_bn": "মুগ ডাল",
+    "category": "Pulse",
+    "seasons": [
+      "Kharif-I"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam"
+    ],
+    "temperature": "Warm; about 25-35 C",
+    "rainfall": "Pre-monsoon; sensitive to waterlogging",
+    "water_demand": "low",
+    "water_requirement": "Usually needs little irrigation; good drainage essential.",
+    "seed_selection": "BARI/BINA Mug varieties with synchronous maturity.",
+    "land_preparation": "2-3 ploughings.",
+    "sowing_method": "Line sowing about 30 cm rows.",
+    "anchor": "sowing",
+    "sowing_window": {
+      "start": [
+        2,
+        15
+      ],
+      "end": [
+        3,
+        31
+      ]
+    },
+    "duration_days": [
+      60,
+      70
+    ],
+    "irrigation": "One irrigation at flowering if dry.",
+    "growth_stages": [
+      {
+        "name": "Vegetative",
+        "name_bn": "অঙ্গজ বৃদ্ধি",
+        "start_day": 0,
+        "end_day": 30
+      },
+      {
+        "name": "Flowering & pod",
+        "name_bn": "ফুল ও শুঁটি",
+        "start_day": 30,
+        "end_day": 55
+      },
+      {
+        "name": "Maturity",
+        "name_bn": "পরিপক্বতা",
+        "start_day": 55,
+        "end_day": 70
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Sow mung bean"
+      },
+      {
+        "day": 20,
+        "type": "monitoring",
+        "title": "Weeding; check yellow mosaic (whitefly)"
+      },
+      {
+        "day": 55,
+        "type": "harvest",
+        "title": "First pod picking (pick 2-3 times)"
+      }
+    ],
+    "pests_diseases": [
+      "Yellow mosaic virus (whitefly)",
+      "Cercospora leaf spot",
+      "Pod borer"
+    ],
+    "harvest": "Pick mature black pods 2-3 times.",
+    "yield_t_ha": [
+      1.0,
+      1.6
+    ],
+    "storage": "Dry and store airtight."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": null,
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "JUTE_TOSSA",
+    "crop_db_name": "Tossa Jute",
+    "name_en": "Jute (Tossa)",
+    "name_bn": "তোষা পাট",
+    "category": "Fibre",
+    "seasons": [
+      "Kharif-I"
+    ],
+    "soil_types": [
+      "Loam",
+      "Clay Loam",
+      "Sandy Loam"
+    ],
+    "temperature": "Warm humid; about 24-35 C",
+    "rainfall": "Pre-monsoon and monsoon rain",
+    "water_demand": "medium",
+    "water_requirement": "Mostly rain-fed; early irrigation if pre-monsoon is dry; needs water bodies for retting.",
+    "seed_selection": "BJRI tossa varieties; certified seed.",
+    "land_preparation": "Fine tilth, weed-free.",
+    "sowing_method": "Broadcast or line sowing (about 30 cm rows), thin to ~7-10 cm plant spacing.",
+    "anchor": "sowing",
+    "sowing_window": {
+      "start": [
+        3,
+        15
+      ],
+      "end": [
+        4,
+        30
+      ]
+    },
+    "duration_days": [
+      100,
+      120
+    ],
+    "irrigation": "Irrigate early stage if dry; avoid waterlogging when young.",
+    "growth_stages": [
+      {
+        "name": "Establishment",
+        "name_bn": "প্রতিষ্ঠা",
+        "start_day": 0,
+        "end_day": 30
+      },
+      {
+        "name": "Rapid growth",
+        "name_bn": "দ্রুত বৃদ্ধি",
+        "start_day": 30,
+        "end_day": 90
+      },
+      {
+        "name": "Flowering / harvest",
+        "name_bn": "ফুল ও কাটা",
+        "start_day": 90,
+        "end_day": 120
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Sow jute"
+      },
+      {
+        "day": 20,
+        "type": "monitoring",
+        "title": "Thinning and weeding"
+      },
+      {
+        "day": 45,
+        "type": "monitoring",
+        "title": "Check hairy caterpillar and stem rot"
+      },
+      {
+        "day": 110,
+        "type": "harvest",
+        "title": "Harvest at early pod stage and steep for retting"
+      }
+    ],
+    "pests_diseases": [
+      "Stem rot",
+      "Hairy caterpillar",
+      "Jute mite"
+    ],
+    "harvest": "Srabon-Bhadro (Jul-Aug); ret in clean slow-moving water.",
+    "yield_t_ha": [
+      2.5,
+      3.5
+    ],
+    "yield_note": "Dry fibre yield.",
+    "storage": "Store dry fibre bundles off the ground."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 0.02,
+      "container_litres": 8,
+      "space_types": [
+        "rooftop",
+        "balcony",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "",
+      "quality": "estimate",
+      "yield_kg_per_plant": [
+        0.04,
+        0.08
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "ONION",
+    "crop_db_name": "Onion",
+    "name_en": "Onion",
+    "name_bn": "পেঁয়াজ",
+    "category": "Spice",
+    "seasons": [
+      "Rabi"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam"
+    ],
+    "temperature": "Cool for growth, warmer for bulbing",
+    "rainfall": "Dry season",
+    "water_demand": "medium",
+    "water_requirement": "Frequent light irrigations; stop before harvest for better storage.",
+    "seed_selection": "Fresh seed (onion seed loses viability quickly).",
+    "land_preparation": "Fine tilth, raised beds.",
+    "sowing_method": "Transplant 40-45 day seedlings about 15 x 10 cm.",
+    "anchor": "transplanting",
+    "sowing_window": {
+      "start": [
+        11,
+        1
+      ],
+      "end": [
+        12,
+        15
+      ]
+    },
+    "duration_days": [
+      90,
+      110
+    ],
+    "irrigation": "Light irrigation every 10-15 days depending on soil; stop 2-3 weeks before harvest.",
+    "growth_stages": [
+      {
+        "name": "Establishment",
+        "name_bn": "প্রতিষ্ঠা",
+        "start_day": 0,
+        "end_day": 20
+      },
+      {
+        "name": "Vegetative",
+        "name_bn": "অঙ্গজ বৃদ্ধি",
+        "start_day": 20,
+        "end_day": 60
+      },
+      {
+        "name": "Bulbing",
+        "name_bn": "কন্দ গঠন",
+        "start_day": 60,
+        "end_day": 95
+      },
+      {
+        "name": "Maturity",
+        "name_bn": "পরিপক্বতা",
+        "start_day": 95,
+        "end_day": 110
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Transplant seedlings"
+      },
+      {
+        "day": 30,
+        "type": "monitoring",
+        "title": "Check thrips and purple blotch"
+      },
+      {
+        "day": 85,
+        "type": "irrigation",
+        "title": "Stop irrigation"
+      },
+      {
+        "day": 100,
+        "type": "harvest",
+        "title": "Harvest when tops fall over"
+      }
+    ],
+    "pests_diseases": [
+      "Purple blotch",
+      "Thrips",
+      "Stemphylium blight"
+    ],
+    "harvest": "Chaitra (Mar-Apr) when ~70% tops fall.",
+    "yield_t_ha": [
+      10.0,
+      16.0
+    ],
+    "storage": "Cure 7-10 days in shade; store in ventilated racks."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 0.015,
+      "container_litres": 8,
+      "space_types": [
+        "rooftop",
+        "balcony",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "",
+      "quality": "estimate",
+      "yield_kg_per_plant": [
+        0.02,
+        0.04
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "GARLIC",
+    "crop_db_name": "Garlic",
+    "name_en": "Garlic",
+    "name_bn": "রসুন",
+    "category": "Spice",
+    "seasons": [
+      "Rabi"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam"
+    ],
+    "temperature": "Cool season",
+    "rainfall": "Dry season",
+    "water_demand": "medium",
+    "water_requirement": "Light irrigation at 10-15 day intervals.",
+    "seed_selection": "Large healthy cloves.",
+    "land_preparation": "Fine tilth.",
+    "sowing_method": "Plant cloves about 15 x 10 cm.",
+    "anchor": "planting",
+    "sowing_window": {
+      "start": [
+        10,
+        25
+      ],
+      "end": [
+        11,
+        25
+      ]
+    },
+    "duration_days": [
+      130,
+      150
+    ],
+    "irrigation": "Light irrigation every 10-15 days; stop 2-3 weeks before harvest.",
+    "growth_stages": [
+      {
+        "name": "Sprouting",
+        "name_bn": "অঙ্কুরোদগম",
+        "start_day": 0,
+        "end_day": 20
+      },
+      {
+        "name": "Vegetative",
+        "name_bn": "অঙ্গজ বৃদ্ধি",
+        "start_day": 20,
+        "end_day": 90
+      },
+      {
+        "name": "Bulbing",
+        "name_bn": "কন্দ গঠন",
+        "start_day": 90,
+        "end_day": 130
+      },
+      {
+        "name": "Maturity",
+        "name_bn": "পরিপক্বতা",
+        "start_day": 130,
+        "end_day": 150
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Plant cloves"
+      },
+      {
+        "day": 30,
+        "type": "monitoring",
+        "title": "Weeding; check thrips"
+      },
+      {
+        "day": 140,
+        "type": "harvest",
+        "title": "Harvest when leaves yellow"
+      }
+    ],
+    "pests_diseases": [
+      "Purple blotch",
+      "Thrips"
+    ],
+    "harvest": "Falgun-Chaitra (Mar).",
+    "yield_t_ha": [
+      6.0,
+      10.0
+    ],
+    "storage": "Cure and store in dry ventilated place."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 0.2,
+      "container_litres": 12,
+      "space_types": [
+        "rooftop",
+        "balcony",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "",
+      "quality": "estimate",
+      "yield_kg_per_plant": [
+        0.3,
+        0.8
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "CHILI",
+    "crop_db_name": "Chili Pepper",
+    "name_en": "Chili",
+    "name_bn": "মরিচ",
+    "category": "Spice",
+    "seasons": [
+      "Rabi",
+      "Kharif-I"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam"
+    ],
+    "temperature": "About 20-30 C",
+    "rainfall": "Avoid waterlogging",
+    "water_demand": "medium",
+    "water_requirement": "Regular irrigation; very sensitive to waterlogging.",
+    "seed_selection": "Healthy seedlings from a net-covered seedbed (protect from whitefly/virus).",
+    "land_preparation": "Raised beds with drainage.",
+    "sowing_method": "Transplant 30-35 day seedlings about 50 x 40 cm.",
+    "anchor": "transplanting",
+    "sowing_window": {
+      "start": [
+        10,
+        1
+      ],
+      "end": [
+        11,
+        30
+      ]
+    },
+    "duration_days": [
+      150,
+      180
+    ],
+    "duration_note": "Green chili picking starts about 60-70 days after transplanting and continues for months.",
+    "irrigation": "Irrigate when topsoil dries; never leave standing water.",
+    "growth_stages": [
+      {
+        "name": "Establishment",
+        "name_bn": "প্রতিষ্ঠা",
+        "start_day": 0,
+        "end_day": 20
+      },
+      {
+        "name": "Vegetative",
+        "name_bn": "অঙ্গজ বৃদ্ধি",
+        "start_day": 20,
+        "end_day": 50
+      },
+      {
+        "name": "Flowering & fruiting",
+        "name_bn": "ফুল ও ফল",
+        "start_day": 50,
+        "end_day": 180
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Transplant seedlings"
+      },
+      {
+        "day": 25,
+        "type": "monitoring",
+        "title": "Check leaf curl virus (whitefly, mites)"
+      },
+      {
+        "day": 65,
+        "type": "harvest",
+        "title": "First green chili picking (continues every 7-10 days)"
+      }
+    ],
+    "pests_diseases": [
+      "Leaf curl virus",
+      "Anthracnose / die-back",
+      "Thrips and mites"
+    ],
+    "harvest": "Pick green or ripe fruits every 7-10 days.",
+    "yield_t_ha": [
+      8.0,
+      12.0
+    ],
+    "yield_note": "Green chili.",
+    "storage": "Use fresh; dry ripe red chili in sun."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 0.01,
+      "container_litres": 6,
+      "space_types": [
+        "rooftop",
+        "balcony",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "",
+      "quality": "estimate",
+      "yield_kg_per_m2_per_cycle": [
+        0.5,
+        1.0
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "CORIANDER",
+    "crop_db_name": "Coriander",
+    "name_en": "Coriander (leaf)",
+    "name_bn": "ধনিয়া পাতা",
+    "category": "Spice",
+    "seasons": [
+      "Rabi"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam"
+    ],
+    "temperature": "Cool season",
+    "rainfall": "Dry season",
+    "water_demand": "low",
+    "water_requirement": "Light, frequent watering.",
+    "seed_selection": "Split seeds before sowing for faster germination.",
+    "land_preparation": "Fine tilth or container mix.",
+    "sowing_method": "Broadcast or rows in beds/containers.",
+    "anchor": "sowing",
+    "sowing_window": {
+      "start": [
+        10,
+        1
+      ],
+      "end": [
+        12,
+        15
+      ]
+    },
+    "duration_days": [
+      35,
+      45
+    ],
+    "irrigation": "Keep soil moist, not wet.",
+    "growth_stages": [
+      {
+        "name": "Germination",
+        "name_bn": "অঙ্কুরোদগম",
+        "start_day": 0,
+        "end_day": 10
+      },
+      {
+        "name": "Leaf growth",
+        "name_bn": "পাতা বৃদ্ধি",
+        "start_day": 10,
+        "end_day": 45
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Sow coriander"
+      },
+      {
+        "day": 35,
+        "type": "harvest",
+        "title": "Start leaf harvest"
+      }
+    ],
+    "pests_diseases": [
+      "Aphid",
+      "Stem gall"
+    ],
+    "harvest": "Cut leaves from ~35 days.",
+    "yield_t_ha": [
+      5.0,
+      8.0
+    ],
+    "storage": "Use fresh."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 0.25,
+      "container_litres": 20,
+      "space_types": [
+        "rooftop",
+        "balcony",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "Needs 6+ hours sun and staking.",
+      "quality": "estimate",
+      "yield_kg_per_plant": [
+        2.0,
+        4.0
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [
+      {
+        "day": 40,
+        "label": "Flowering"
+      },
+      {
+        "day": 60,
+        "label": "Fruit development"
+      }
+    ],
+    "id": "TOMATO",
+    "crop_db_name": "Tomato",
+    "name_en": "Tomato (winter)",
+    "name_bn": "টমেটো",
+    "category": "Vegetable",
+    "seasons": [
+      "Rabi"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam",
+      "Clay Loam"
+    ],
+    "temperature": "About 15-28 C (summer varieties tolerate more heat)",
+    "rainfall": "Dry season",
+    "water_demand": "medium",
+    "water_requirement": "Regular irrigation; irregular watering causes fruit cracking.",
+    "seed_selection": "BARI Tomato or reliable hybrid seed; seedlings from a healthy seedbed.",
+    "land_preparation": "Raised beds with drains.",
+    "sowing_method": "Transplant 25-30 day seedlings about 60 x 40 cm; stake plants.",
+    "anchor": "transplanting",
+    "sowing_window": {
+      "start": [
+        10,
+        1
+      ],
+      "end": [
+        11,
+        30
+      ]
+    },
+    "duration_days": [
+      100,
+      120
+    ],
+    "duration_note": "First harvest about 60-70 days after transplanting.",
+    "irrigation": "Irrigate every 7-10 days depending on soil; avoid wetting leaves late in the day.",
+    "growth_stages": [
+      {
+        "name": "Establishment",
+        "name_bn": "প্রতিষ্ঠা",
+        "start_day": 0,
+        "end_day": 15
+      },
+      {
+        "name": "Vegetative",
+        "name_bn": "অঙ্গজ বৃদ্ধি",
+        "start_day": 15,
+        "end_day": 35
+      },
+      {
+        "name": "Flowering",
+        "name_bn": "ফুল আসা",
+        "start_day": 35,
+        "end_day": 55
+      },
+      {
+        "name": "Fruiting & harvest",
+        "name_bn": "ফল ও সংগ্রহ",
+        "start_day": 55,
+        "end_day": 120
+      }
+    ],
+    "tasks": [
+      {
+        "day": -28,
+        "type": "seed_prep",
+        "title": "Sow seedbed (25-30 days before transplanting)"
+      },
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Transplant seedlings"
+      },
+      {
+        "day": 20,
+        "type": "monitoring",
+        "title": "Staking; check whitefly (leaf curl virus)"
+      },
+      {
+        "day": 40,
+        "type": "monitoring",
+        "title": "Check early/late blight and fruit borer"
+      },
+      {
+        "day": 65,
+        "type": "harvest",
+        "title": "First harvest (pick at breaker stage)"
+      }
+    ],
+    "pests_diseases": [
+      "Late blight",
+      "Early blight",
+      "Tomato yellow leaf curl virus",
+      "Bacterial wilt",
+      "Fruit borer"
+    ],
+    "harvest": "Pick at colour-turning stage every 3-4 days.",
+    "yield_t_ha": [
+      50.0,
+      80.0
+    ],
+    "storage": "Cool shade; do not refrigerate unripe fruit."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 0.4,
+      "container_litres": 20,
+      "space_types": [
+        "rooftop",
+        "balcony",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "",
+      "quality": "estimate",
+      "yield_kg_per_plant": [
+        1.5,
+        3.0
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "EGGPLANT",
+    "crop_db_name": "Eggplant",
+    "name_en": "Eggplant (Brinjal)",
+    "name_bn": "বেগুন",
+    "category": "Vegetable",
+    "seasons": [
+      "Rabi",
+      "Kharif-I"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam",
+      "Clay Loam"
+    ],
+    "temperature": "About 20-32 C",
+    "rainfall": "Needs drainage",
+    "water_demand": "medium",
+    "water_requirement": "Regular irrigation; good drainage.",
+    "seed_selection": "BARI Begun or Bt brinjal varieties approved in Bangladesh.",
+    "land_preparation": "Raised beds.",
+    "sowing_method": "Transplant 30-35 day seedlings about 75 x 60 cm.",
+    "anchor": "transplanting",
+    "sowing_window": {
+      "start": [
+        10,
+        1
+      ],
+      "end": [
+        11,
+        30
+      ]
+    },
+    "duration_days": [
+      150,
+      180
+    ],
+    "duration_note": "Harvest starts ~60-70 DAT and continues.",
+    "irrigation": "Irrigate every 10-15 days in winter; more often in heat.",
+    "growth_stages": [
+      {
+        "name": "Establishment",
+        "name_bn": "প্রতিষ্ঠা",
+        "start_day": 0,
+        "end_day": 20
+      },
+      {
+        "name": "Vegetative",
+        "name_bn": "অঙ্গজ বৃদ্ধি",
+        "start_day": 20,
+        "end_day": 50
+      },
+      {
+        "name": "Flowering & fruiting",
+        "name_bn": "ফুল ও ফল",
+        "start_day": 50,
+        "end_day": 180
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Transplant seedlings"
+      },
+      {
+        "day": 20,
+        "type": "monitoring",
+        "title": "Install pheromone traps; remove infested shoots (fruit & shoot borer)"
+      },
+      {
+        "day": 65,
+        "type": "harvest",
+        "title": "First harvest (continue every 5-7 days)"
+      }
+    ],
+    "pests_diseases": [
+      "Brinjal shoot and fruit borer",
+      "Bacterial wilt",
+      "Phomopsis blight"
+    ],
+    "harvest": "Pick tender fruits every 5-7 days.",
+    "yield_t_ha": [
+      30.0,
+      45.0
+    ],
+    "storage": "Use fresh."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 0.27,
+      "container_litres": 20,
+      "space_types": [
+        "rooftop",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "",
+      "quality": "estimate",
+      "yield_kg_per_plant": [
+        1.0,
+        2.0
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "CABBAGE",
+    "crop_db_name": "Cabbage",
+    "name_en": "Cabbage",
+    "name_bn": "বাঁধাকপি",
+    "category": "Vegetable",
+    "seasons": [
+      "Rabi"
+    ],
+    "soil_types": [
+      "Loam",
+      "Clay Loam"
+    ],
+    "temperature": "Cool; about 15-22 C",
+    "rainfall": "Dry season",
+    "water_demand": "medium",
+    "water_requirement": "Regular irrigation during head formation.",
+    "seed_selection": "Suitable early/mid-season hybrid.",
+    "land_preparation": "Fine tilth, beds.",
+    "sowing_method": "Transplant 25-30 day seedlings about 60 x 45 cm.",
+    "anchor": "transplanting",
+    "sowing_window": {
+      "start": [
+        10,
+        1
+      ],
+      "end": [
+        11,
+        30
+      ]
+    },
+    "duration_days": [
+      70,
+      90
+    ],
+    "irrigation": "Irrigate every 8-10 days; critical during head formation.",
+    "growth_stages": [
+      {
+        "name": "Establishment",
+        "name_bn": "প্রতিষ্ঠা",
+        "start_day": 0,
+        "end_day": 20
+      },
+      {
+        "name": "Leaf growth",
+        "name_bn": "পাতা বৃদ্ধি",
+        "start_day": 20,
+        "end_day": 45
+      },
+      {
+        "name": "Head formation",
+        "name_bn": "মাথা গঠন",
+        "start_day": 45,
+        "end_day": 90
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Transplant seedlings"
+      },
+      {
+        "day": 20,
+        "type": "monitoring",
+        "title": "Check diamondback moth and aphids"
+      },
+      {
+        "day": 80,
+        "type": "harvest",
+        "title": "Harvest firm heads"
+      }
+    ],
+    "pests_diseases": [
+      "Diamondback moth",
+      "Aphid",
+      "Black rot",
+      "Cutworm"
+    ],
+    "harvest": "Cut firm, compact heads.",
+    "yield_t_ha": [
+      50.0,
+      70.0
+    ],
+    "storage": "Cool place for 1-2 weeks."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 0.27,
+      "container_litres": 20,
+      "space_types": [
+        "rooftop",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "",
+      "quality": "estimate",
+      "yield_kg_per_plant": [
+        0.5,
+        1.0
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "CAULIFLOWER",
+    "crop_db_name": "Cauliflower",
+    "name_en": "Cauliflower",
+    "name_bn": "ফুলকপি",
+    "category": "Vegetable",
+    "seasons": [
+      "Rabi"
+    ],
+    "soil_types": [
+      "Loam",
+      "Clay Loam"
+    ],
+    "temperature": "Cool; variety-specific",
+    "rainfall": "Dry season",
+    "water_demand": "medium",
+    "water_requirement": "Regular irrigation; boron deficiency causes hollow stem/browning.",
+    "seed_selection": "Early, mid or late variety to match sowing time.",
+    "land_preparation": "Fine tilth.",
+    "sowing_method": "Transplant 25-30 day seedlings about 60 x 45 cm.",
+    "anchor": "transplanting",
+    "sowing_window": {
+      "start": [
+        9,
+        15
+      ],
+      "end": [
+        11,
+        30
+      ]
+    },
+    "duration_days": [
+      60,
+      90
+    ],
+    "irrigation": "Irrigate every 8-10 days.",
+    "growth_stages": [
+      {
+        "name": "Establishment",
+        "name_bn": "প্রতিষ্ঠা",
+        "start_day": 0,
+        "end_day": 20
+      },
+      {
+        "name": "Leaf growth",
+        "name_bn": "পাতা বৃদ্ধি",
+        "start_day": 20,
+        "end_day": 45
+      },
+      {
+        "name": "Curd formation",
+        "name_bn": "ফুল গঠন",
+        "start_day": 45,
+        "end_day": 90
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Transplant seedlings"
+      },
+      {
+        "day": 45,
+        "type": "monitoring",
+        "title": "Blanch curds (tie leaves) for white curd"
+      },
+      {
+        "day": 75,
+        "type": "harvest",
+        "title": "Harvest compact curds"
+      }
+    ],
+    "pests_diseases": [
+      "Diamondback moth",
+      "Black rot",
+      "Boron deficiency"
+    ],
+    "harvest": "Harvest compact white curds.",
+    "yield_t_ha": [
+      25.0,
+      35.0
+    ],
+    "storage": "Use within days."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 0.01,
+      "container_litres": 6,
+      "space_types": [
+        "rooftop",
+        "balcony",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "",
+      "quality": "estimate",
+      "yield_kg_per_m2_per_cycle": [
+        0.8,
+        1.5
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "RED_AMARANTH",
+    "crop_db_name": "Red Amaranth",
+    "name_en": "Red amaranth",
+    "name_bn": "লালশাক",
+    "category": "Leafy vegetable",
+    "seasons": [
+      "Rabi",
+      "Kharif-I",
+      "Kharif-II"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam"
+    ],
+    "temperature": "Grows most of the year",
+    "rainfall": "Avoid waterlogging",
+    "water_demand": "low",
+    "water_requirement": "Light frequent watering.",
+    "seed_selection": "Fresh seed; mix with sand for even sowing.",
+    "land_preparation": "Fine tilth or container mix.",
+    "sowing_method": "Broadcast or rows; thin early.",
+    "anchor": "sowing",
+    "sowing_window": {
+      "start": [
+        1,
+        1
+      ],
+      "end": [
+        12,
+        31
+      ]
+    },
+    "duration_days": [
+      25,
+      35
+    ],
+    "irrigation": "Keep soil moist.",
+    "growth_stages": [
+      {
+        "name": "Germination",
+        "name_bn": "অঙ্কুরোদগম",
+        "start_day": 0,
+        "end_day": 7
+      },
+      {
+        "name": "Leaf growth",
+        "name_bn": "পাতা বৃদ্ধি",
+        "start_day": 7,
+        "end_day": 35
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Sow red amaranth"
+      },
+      {
+        "day": 28,
+        "type": "harvest",
+        "title": "Harvest whole plants (resow every 3-4 weeks)"
+      }
+    ],
+    "pests_diseases": [
+      "Leaf caterpillar",
+      "White rust"
+    ],
+    "harvest": "Uproot or cut at 25-35 days.",
+    "yield_t_ha": [
+      8.0,
+      12.0
+    ],
+    "storage": "Use fresh."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 0.01,
+      "container_litres": 6,
+      "space_types": [
+        "rooftop",
+        "balcony",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "",
+      "quality": "estimate",
+      "yield_kg_per_m2_per_cycle": [
+        1.0,
+        2.0
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "SPINACH",
+    "crop_db_name": "Spinach",
+    "name_en": "Spinach",
+    "name_bn": "পালংশাক",
+    "category": "Leafy vegetable",
+    "seasons": [
+      "Rabi"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam"
+    ],
+    "temperature": "Cool season",
+    "rainfall": "Dry season",
+    "water_demand": "low",
+    "water_requirement": "Light frequent watering.",
+    "seed_selection": "Soak seed overnight before sowing.",
+    "land_preparation": "Fine tilth.",
+    "sowing_method": "Rows or broadcast.",
+    "anchor": "sowing",
+    "sowing_window": {
+      "start": [
+        10,
+        1
+      ],
+      "end": [
+        12,
+        31
+      ]
+    },
+    "duration_days": [
+      35,
+      45
+    ],
+    "irrigation": "Keep soil moist.",
+    "growth_stages": [
+      {
+        "name": "Germination",
+        "name_bn": "অঙ্কুরোদগম",
+        "start_day": 0,
+        "end_day": 10
+      },
+      {
+        "name": "Leaf growth",
+        "name_bn": "পাতা বৃদ্ধি",
+        "start_day": 10,
+        "end_day": 45
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Sow spinach"
+      },
+      {
+        "day": 35,
+        "type": "harvest",
+        "title": "Start cutting leaves"
+      }
+    ],
+    "pests_diseases": [
+      "Leaf spot",
+      "Aphid"
+    ],
+    "harvest": "Cut leaves from 35 days; several cuttings.",
+    "yield_t_ha": [
+      10.0,
+      15.0
+    ],
+    "storage": "Use fresh."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 0.25,
+      "container_litres": 20,
+      "space_types": [
+        "rooftop",
+        "balcony",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "",
+      "quality": "estimate",
+      "yield_kg_per_plant": [
+        2.0,
+        4.0
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "MALABAR_SPINACH",
+    "crop_db_name": "Malabar Spinach",
+    "name_en": "Malabar spinach",
+    "name_bn": "পুঁইশাক",
+    "category": "Leafy vegetable",
+    "seasons": [
+      "Kharif-I",
+      "Kharif-II"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam"
+    ],
+    "temperature": "Warm; about 25-35 C",
+    "rainfall": "Tolerates monsoon with drainage",
+    "water_demand": "medium",
+    "water_requirement": "Regular watering in dry weather.",
+    "seed_selection": "Soak seed 24 h.",
+    "land_preparation": "Pits or containers with trellis.",
+    "sowing_method": "Sow 2-3 seeds per pit; give support.",
+    "anchor": "sowing",
+    "sowing_window": {
+      "start": [
+        2,
+        15
+      ],
+      "end": [
+        5,
+        31
+      ]
+    },
+    "duration_days": [
+      120,
+      180
+    ],
+    "duration_note": "Leaf/shoot picking from about 40 days for months.",
+    "irrigation": "Water when topsoil dries.",
+    "growth_stages": [
+      {
+        "name": "Establishment",
+        "name_bn": "প্রতিষ্ঠা",
+        "start_day": 0,
+        "end_day": 30
+      },
+      {
+        "name": "Vine growth & picking",
+        "name_bn": "লতা বৃদ্ধি ও সংগ্রহ",
+        "start_day": 30,
+        "end_day": 180
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Sow seeds"
+      },
+      {
+        "day": 20,
+        "type": "monitoring",
+        "title": "Provide trellis"
+      },
+      {
+        "day": 40,
+        "type": "harvest",
+        "title": "Start picking tender shoots"
+      }
+    ],
+    "pests_diseases": [
+      "Leaf spot (Cercospora)"
+    ],
+    "harvest": "Pick tender shoots every 7-10 days.",
+    "yield_t_ha": [
+      25.0,
+      40.0
+    ],
+    "storage": "Use fresh."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 0.24,
+      "container_litres": 15,
+      "space_types": [
+        "rooftop",
+        "balcony",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "",
+      "quality": "estimate",
+      "yield_kg_per_plant": [
+        0.3,
+        0.6
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "OKRA",
+    "crop_db_name": "Okra",
+    "name_en": "Okra (Lady's finger)",
+    "name_bn": "ঢেঁড়স",
+    "category": "Vegetable",
+    "seasons": [
+      "Kharif-I"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam"
+    ],
+    "temperature": "Warm; about 25-35 C",
+    "rainfall": "Needs drainage",
+    "water_demand": "medium",
+    "water_requirement": "Regular irrigation in dry periods.",
+    "seed_selection": "YVMV-tolerant variety; soak seed overnight.",
+    "land_preparation": "Fine tilth.",
+    "sowing_method": "Direct sow about 60 x 40 cm.",
+    "anchor": "sowing",
+    "sowing_window": {
+      "start": [
+        2,
+        1
+      ],
+      "end": [
+        4,
+        30
+      ]
+    },
+    "duration_days": [
+      90,
+      110
+    ],
+    "duration_note": "Picking from ~45 days.",
+    "irrigation": "Every 7-10 days in dry weather.",
+    "growth_stages": [
+      {
+        "name": "Vegetative",
+        "name_bn": "অঙ্গজ বৃদ্ধি",
+        "start_day": 0,
+        "end_day": 40
+      },
+      {
+        "name": "Flowering & picking",
+        "name_bn": "ফুল ও সংগ্রহ",
+        "start_day": 40,
+        "end_day": 110
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Sow okra"
+      },
+      {
+        "day": 25,
+        "type": "monitoring",
+        "title": "Rogue yellow vein mosaic plants; check whitefly"
+      },
+      {
+        "day": 45,
+        "type": "harvest",
+        "title": "Pick tender pods every 2-3 days"
+      }
+    ],
+    "pests_diseases": [
+      "Yellow vein mosaic virus",
+      "Shoot and fruit borer",
+      "Jassid"
+    ],
+    "harvest": "Pick pods 3-5 days after flowering.",
+    "yield_t_ha": [
+      10.0,
+      15.0
+    ],
+    "storage": "Use within 2-3 days."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 2.0,
+      "container_litres": 60,
+      "space_types": [
+        "rooftop",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "Needs a large drum/half-drum and a trellis.",
+      "quality": "estimate",
+      "yield_kg_per_plant": [
+        10.0,
+        20.0
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "BOTTLE_GOURD",
+    "crop_db_name": "Bottle Gourd",
+    "name_en": "Bottle gourd",
+    "name_bn": "লাউ",
+    "category": "Vegetable",
+    "seasons": [
+      "Rabi",
+      "Kharif-I"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam",
+      "Clay Loam"
+    ],
+    "temperature": "About 18-32 C",
+    "rainfall": "Drainage needed",
+    "water_demand": "medium",
+    "water_requirement": "Regular irrigation in pits.",
+    "seed_selection": "Healthy seed; soak 12-24 h.",
+    "land_preparation": "Pits about 50 x 50 x 45 cm with compost; trellis (macha).",
+    "sowing_method": "2-3 seeds or 1 seedling per pit, about 2 m apart.",
+    "anchor": "sowing",
+    "sowing_window": {
+      "start": [
+        9,
+        1
+      ],
+      "end": [
+        10,
+        31
+      ]
+    },
+    "duration_days": [
+      120,
+      150
+    ],
+    "duration_note": "Fruiting from about 60-70 days.",
+    "irrigation": "Water pits every 5-7 days in dry weather.",
+    "growth_stages": [
+      {
+        "name": "Establishment",
+        "name_bn": "প্রতিষ্ঠা",
+        "start_day": 0,
+        "end_day": 25
+      },
+      {
+        "name": "Vine growth",
+        "name_bn": "লতা বৃদ্ধি",
+        "start_day": 25,
+        "end_day": 55
+      },
+      {
+        "name": "Flowering & fruiting",
+        "name_bn": "ফুল ও ফল",
+        "start_day": 55,
+        "end_day": 150
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Sow in pits"
+      },
+      {
+        "day": 25,
+        "type": "monitoring",
+        "title": "Build trellis"
+      },
+      {
+        "day": 50,
+        "type": "monitoring",
+        "title": "Hand-pollinate in morning if fruit set is poor; fruit fly traps"
+      },
+      {
+        "day": 65,
+        "type": "harvest",
+        "title": "First harvest of tender fruits"
+      }
+    ],
+    "pests_diseases": [
+      "Fruit fly",
+      "Red pumpkin beetle",
+      "Downy mildew"
+    ],
+    "harvest": "Harvest tender fruits.",
+    "yield_t_ha": [
+      30.0,
+      45.0
+    ],
+    "storage": "Use within a week."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 0.5,
+      "container_litres": 25,
+      "space_types": [
+        "rooftop",
+        "balcony",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "",
+      "quality": "estimate",
+      "yield_kg_per_plant": [
+        1.5,
+        3.0
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "BITTER_GOURD",
+    "crop_db_name": "Bitter Gourd",
+    "name_en": "Bitter gourd",
+    "name_bn": "করলা",
+    "category": "Vegetable",
+    "seasons": [
+      "Kharif-I"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam"
+    ],
+    "temperature": "Warm",
+    "rainfall": "Drainage needed",
+    "water_demand": "medium",
+    "water_requirement": "Regular irrigation in dry weather.",
+    "seed_selection": "Soak seed 24 h.",
+    "land_preparation": "Pits with compost; trellis.",
+    "sowing_method": "2-3 seeds per pit about 1.5 m apart.",
+    "anchor": "sowing",
+    "sowing_window": {
+      "start": [
+        2,
+        1
+      ],
+      "end": [
+        4,
+        30
+      ]
+    },
+    "duration_days": [
+      100,
+      130
+    ],
+    "duration_note": "Picking from about 50-60 days.",
+    "irrigation": "Water pits every 5-7 days in dry weather.",
+    "growth_stages": [
+      {
+        "name": "Establishment",
+        "name_bn": "প্রতিষ্ঠা",
+        "start_day": 0,
+        "end_day": 25
+      },
+      {
+        "name": "Vine growth",
+        "name_bn": "লতা বৃদ্ধি",
+        "start_day": 25,
+        "end_day": 45
+      },
+      {
+        "name": "Flowering & fruiting",
+        "name_bn": "ফুল ও ফল",
+        "start_day": 45,
+        "end_day": 130
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Sow in pits"
+      },
+      {
+        "day": 20,
+        "type": "monitoring",
+        "title": "Trellis; fruit fly traps"
+      },
+      {
+        "day": 55,
+        "type": "harvest",
+        "title": "Pick tender fruits every 3-4 days"
+      }
+    ],
+    "pests_diseases": [
+      "Fruit fly",
+      "Downy mildew",
+      "Powdery mildew"
+    ],
+    "harvest": "Pick tender green fruits.",
+    "yield_t_ha": [
+      15.0,
+      25.0
+    ],
+    "storage": "Use within days."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 4.0,
+      "container_litres": 80,
+      "space_types": [
+        "rooftop",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "Large drum; yield over ~1 year.",
+      "quality": "estimate",
+      "yield_kg_per_plant": [
+        15.0,
+        30.0
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "PAPAYA",
+    "crop_db_name": "Papaya",
+    "name_en": "Papaya",
+    "name_bn": "পেঁপে",
+    "category": "Fruit",
+    "seasons": [
+      "Rabi",
+      "Kharif-I"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam"
+    ],
+    "temperature": "Warm; frost/waterlogging sensitive",
+    "rainfall": "Must not stand in water",
+    "water_demand": "medium",
+    "water_requirement": "Regular watering; even short waterlogging can kill plants.",
+    "seed_selection": "Seedlings of a recommended variety (e.g. Shahi); plant extra and keep female/bisexual plants.",
+    "land_preparation": "Raised pits with compost.",
+    "sowing_method": "Plant 40-50 day seedlings about 2 x 2 m.",
+    "anchor": "planting",
+    "sowing_window": {
+      "start": [
+        9,
+        15
+      ],
+      "end": [
+        10,
+        31
+      ]
+    },
+    "duration_days": [
+      300,
+      730
+    ],
+    "duration_note": "First fruit about 6-8 months after planting; productive ~2 years.",
+    "irrigation": "Water when topsoil dries; ensure drainage.",
+    "growth_stages": [
+      {
+        "name": "Establishment",
+        "name_bn": "প্রতিষ্ঠা",
+        "start_day": 0,
+        "end_day": 60
+      },
+      {
+        "name": "Vegetative",
+        "name_bn": "অঙ্গজ বৃদ্ধি",
+        "start_day": 60,
+        "end_day": 150
+      },
+      {
+        "name": "Flowering & fruiting",
+        "name_bn": "ফুল ও ফল",
+        "start_day": 150,
+        "end_day": 730
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Plant seedlings"
+      },
+      {
+        "day": 120,
+        "type": "monitoring",
+        "title": "Identify and thin male plants"
+      },
+      {
+        "day": 210,
+        "type": "harvest",
+        "title": "First fruits (green or ripe)"
+      }
+    ],
+    "pests_diseases": [
+      "Papaya ring spot virus",
+      "Mealybug",
+      "Stem/root rot"
+    ],
+    "harvest": "Green as vegetable or when yellow streaks appear.",
+    "yield_t_ha": [
+      40.0,
+      80.0
+    ],
+    "storage": "Ripe fruit 2-3 days."
+  },
+  {
+    "quality": "compiled_reference",
+    "sources": [
+      "BARI Krishi Projukti Hatboi (Handbook of Agro-technology) - bari.gov.bd",
+      "BRRI Adhunik Dhaner Chash - brri.gov.bd",
+      "DAE crop production technology pages - dae.gov.bd"
+    ],
+    "last_reviewed": "2026-12-02",
+    "cultivation_cost": null,
+    "disease_management": "Use IPM first: resistant/tolerant varieties, healthy seed, field sanitation, balanced fertilizer, crop rotation, light/pheromone traps where suitable. If a pesticide is needed, use only a DAE-registered product, follow its label dose and pre-harvest interval, and consult the Sub-Assistant Agriculture Officer (SAAO). This app gives no pesticide doses.",
+    "home_garden": {
+      "container_friendly": true,
+      "spacing_m2_per_plant": 2.0,
+      "container_litres": 80,
+      "space_types": [
+        "rooftop",
+        "backyard",
+        "small_garden"
+      ],
+      "note": "Half drum; yearly yield after establishment.",
+      "quality": "estimate",
+      "yield_kg_per_plant": [
+        3.0,
+        8.0
+      ]
+    },
+    "seed_rate_kg_per_ha": null,
+    "critical_irrigation": [],
+    "id": "LEMON",
+    "crop_db_name": "Lemon",
+    "name_en": "Lemon",
+    "name_bn": "লেবু",
+    "category": "Fruit",
+    "seasons": [
+      "Kharif-I",
+      "Kharif-II"
+    ],
+    "soil_types": [
+      "Loam",
+      "Sandy Loam"
+    ],
+    "temperature": "Warm",
+    "rainfall": "Good drainage",
+    "water_demand": "low",
+    "water_requirement": "Water in dry season; avoid waterlogging.",
+    "seed_selection": "Grafted/layered plants (e.g. BARI Lebu varieties) from a reliable nursery.",
+    "land_preparation": "Pit with compost.",
+    "sowing_method": "Plant grafted saplings in monsoon (May-Sep) about 2.5-3 m apart.",
+    "anchor": "planting",
+    "sowing_window": {
+      "start": [
+        5,
+        1
+      ],
+      "end": [
+        9,
+        30
+      ]
+    },
+    "duration_days": [
+      365,
+      1095
+    ],
+    "duration_note": "Grafted plants may fruit from about the second year.",
+    "irrigation": "Water every 7-10 days in dry season.",
+    "growth_stages": [
+      {
+        "name": "Establishment",
+        "name_bn": "প্রতিষ্ঠা",
+        "start_day": 0,
+        "end_day": 180
+      },
+      {
+        "name": "Vegetative",
+        "name_bn": "অঙ্গজ বৃদ্ধি",
+        "start_day": 180,
+        "end_day": 540
+      },
+      {
+        "name": "Bearing",
+        "name_bn": "ফল ধরা",
+        "start_day": 540,
+        "end_day": 1095
+      }
+    ],
+    "tasks": [
+      {
+        "day": 0,
+        "type": "sowing",
+        "title": "Plant sapling"
+      },
+      {
+        "day": 90,
+        "type": "monitoring",
+        "title": "Check citrus canker and leaf miner"
+      }
+    ],
+    "pests_diseases": [
+      "Citrus canker",
+      "Leaf miner",
+      "Lemon butterfly"
+    ],
+    "harvest": "Pick when fruits reach full size.",
+    "yield_t_ha": [
+      10.0,
+      20.0
+    ],
+    "storage": "Room temperature 1-2 weeks."
+  }
+]

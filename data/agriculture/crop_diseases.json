@@ -1,0 +1,385 @@
+[
+  {
+    "id": "RICE_DISEASE_001",
+    "crop": "Rice",
+    "crop_bn": "ধান",
+    "disease": "Blast",
+    "disease_bn": "ব্লাস্ট রোগ",
+    "aliases": [
+      "Rice blast",
+      "ধানের ব্লাস্ট",
+      "পাতা ব্লাস্ট",
+      "গিঁট ব্লাস্ট",
+      "শীষ ব্লাস্ট"
+    ],
+    "pathogen": "Fungal disease",
+    "symptoms": [
+      "পাতায় প্রথমে ধূসর বা নীলচে রঙের ভেজা ভেজা দাগ দেখা যায়; পরে দাগ বড় হয়ে মাঝখান ধূসর/সাদা এবং কিনারা বাদামি হতে পারে।",
+      "গিঁট আক্রান্ত হলে গিঁট কালচে ও দুর্বল হয়; শীষের গোড়া আক্রান্ত হলে শীষ শুকিয়ে যেতে পারে।"
+    ],
+    "favorable_conditions": [
+      "রাতের তাপমাত্রা 16–20°C, দিনের তাপমাত্রা 25–30°C, আপেক্ষিক আর্দ্রতা 90%-এর বেশি এবং মেঘলা আবহাওয়া।"
+    ],
+    "management": [
+      "সুস্থ বীজ ব্যবহার, সুষম মাত্রায় সার প্রয়োগ এবং রোগপ্রতিরোধী জাত চাষ।",
+      "প্রাথমিক অবস্থায় বিঘাপ্রতি ৫ কেজি পটাশ সার উপরিপ্রয়োগের পরামর্শ BRRI fact sheet-এ রয়েছে।"
+    ],
+    "pesticide_recommendations": [
+      {
+        "source_reported_product": "Nativo 75WG / Trooper",
+        "source_reported_dose": "0.6 g per litre of water",
+        "source_note": "BAMIS Rice disease page; product formulation and current registration should be checked against the current label."
+      },
+      {
+        "source_reported_product": "Amistar Top 325 SC",
+        "source_reported_dose": "1 ml per litre of water",
+        "source_note": "BAMIS Rice disease page; current registration and label should be checked."
+      }
+    ],
+    "source_name": [
+      "BRRI Rice Profile – Blast fact sheet",
+      "DAE BAMIS – Diseases Information: Rice"
+    ],
+    "source_urls": [
+      "https://riceprofile.brri.gov.bd/media/documents/file/rogbalai_27256_2021-11-09.pdf",
+      "https://www.bamis.gov.bd/en/diseases/1/all/76/"
+    ],
+    "verified_date": "2026-12-02",
+    "record_completeness": "verified_source_summary",
+    "verification_status": "verified"
+  },
+  {
+    "id": "RICE_DISEASE_002",
+    "crop": "Rice",
+    "crop_bn": "ধান",
+    "disease": "Brown Spot",
+    "disease_bn": "বাদামি দাগ রোগ",
+    "aliases": [
+      "Brown spot",
+      "ধানের বাদামি দাগ",
+      "বাদামি দাগ"
+    ],
+    "pathogen": "Fungal disease",
+    "symptoms": [
+      "পাতায় প্রথমে ছোট ছোট বাদামি দাগ দেখা যায়; দাগ বড় হলে অনেক ক্ষেত্রে মাঝখান ধূসর বা হালকা বাদামি হয়।",
+      "বীজে হালকা থেকে গাঢ় বাদামি দাগ দেখা যেতে পারে; তীব্র আক্রমণে বীজের বড় অংশ আক্রান্ত হতে পারে।"
+    ],
+    "favorable_conditions": [
+      "28–30°C তাপমাত্রা, উচ্চ আপেক্ষিক আর্দ্রতা ও মেঘলা আবহাওয়া।",
+      "মাটিতে খাদ্য উপাদান বা পানির ঘাটতি থাকলে রোগের মাত্রা বাড়তে পারে।"
+    ],
+    "management": [
+      "সুষম সার ব্যবস্থাপনা, সঠিক পানি ব্যবস্থাপনা এবং সুস্থ বীজ ব্যবহার।",
+      "BRRI fact sheet-এ বীজ শোধন ও সুষম সার ব্যবস্থাপনার কথা উল্লেখ আছে।"
+    ],
+    "pesticide_recommendations": [],
+    "source_name": [
+      "BRRI Rice Profile – Brown Spot fact sheet",
+      "DAE BAMIS – Diseases Information: Rice"
+    ],
+    "source_urls": [
+      "https://riceprofile.brri.gov.bd/media/documents/file/rogbalai_35257_2021-11-09.pdf",
+      "https://www.bamis.gov.bd/en/diseases/1/all/76/"
+    ],
+    "verified_date": "2026-12-02",
+    "record_completeness": "verified_source_summary",
+    "verification_status": "verified"
+  },
+  {
+    "id": "RICE_DISEASE_003",
+    "crop": "Rice",
+    "crop_bn": "ধান",
+    "disease": "Bakanae",
+    "disease_bn": "বাকানি রোগ",
+    "aliases": [
+      "Bakanae disease",
+      "গোড়া পচা",
+      "লম্বা চারা রোগ",
+      "ধানের বাকানি"
+    ],
+    "pathogen": "Fungal disease",
+    "symptoms": [
+      "আক্রান্ত চারা বা গাছ অস্বাভাবিক লম্বা ও চিকন হতে পারে; কখনো সুস্থ গাছের তুলনায় অনেক লম্বা দেখা যায়।",
+      "আক্রান্ত গাছের রং হালকা সবুজ হতে পারে; গাছ বেঁচে থাকলেও শেষে শুকিয়ে যেতে পারে।",
+      "কাণ্ডের গোড়ায় বা গিঁটে সাদা/গোলাপি ছত্রাকের আবরণ দেখা যেতে পারে।"
+    ],
+    "favorable_conditions": [
+      "রোগাক্রান্ত বীজের মাধ্যমে রোগ ছড়ায়; উষ্ণ ও আর্দ্র পরিবেশে রোগের বিস্তার বাড়তে পারে।"
+    ],
+    "management": [
+      "রোগমুক্ত ও স্বাস্থ্যসম্মত বীজ ব্যবহার।",
+      "আক্রান্ত গাছ তুলে নষ্ট করা; পরিমিত ইউরিয়া ব্যবহার।",
+      "বীজতলা ও জমিতে পরিচ্ছন্নতা বজায় রাখা।"
+    ],
+    "pesticide_recommendations": [
+      {
+        "source_reported_product": "Carbendazim (Bavistin DF / Bendazim 50 WP / Haydazim 50 WP)",
+        "source_reported_dose": "3.0 g per kg seed (seed treatment)",
+        "source_note": "Dose as stated on DAE BAMIS Rice disease page."
+      }
+    ],
+    "source_name": [
+      "BRRI Rice Profile – Bakanae fact sheet",
+      "DAE BAMIS – Diseases Information: Rice"
+    ],
+    "source_urls": [
+      "https://riceprofile.brri.gov.bd/media/documents/file/rogbalai_83048_2021-11-09.pdf",
+      "https://www.bamis.gov.bd/en/diseases/1/all/76/"
+    ],
+    "verified_date": "2026-12-02",
+    "record_completeness": "verified_source_summary",
+    "verification_status": "verified"
+  },
+  {
+    "id": "RICE_DISEASE_004",
+    "crop": "Rice",
+    "crop_bn": "ধান",
+    "disease": "Tungro",
+    "disease_bn": "টুংরো রোগ",
+    "aliases": [
+      "Rice tungro",
+      "Tungro virus",
+      "ধানের টুংরো",
+      "সবুজ পাতাফড়িং বাহিত রোগ"
+    ],
+    "pathogen": "Viral disease",
+    "symptoms": [
+      "গাছ হলুদ বা কমলা বর্ণ ধারণ করে এবং খাটো হয়ে যায়।",
+      "কচি পাতা হলদে, চওড়া-খাটো বা মোচড়ানো হতে পারে; আক্রান্ত গাছের কুশি ও শীষের সংখ্যা কমে যেতে পারে।"
+    ],
+    "favorable_conditions": [
+      "সবুজ পাতাফড়িং (Green leafhopper) ভাইরাসের বাহক; বাহক পোকা উপস্থিত থাকলে রোগ ছড়াতে পারে।"
+    ],
+    "management": [
+      "আক্রান্ত গাছ প্রাথমিক অবস্থায় তুলে মাটিতে পুঁতে ফেলা।",
+      "বীজতলা তৈরির সময় আশপাশের আগাছা ও স্বতঃস্ফূর্ত ধানগাছ পরিষ্কার রাখা।",
+      "বাহক পোকা পর্যবেক্ষণ ও সমন্বিত ব্যবস্থাপনা করা।"
+    ],
+    "pesticide_recommendations": [
+      {
+        "source_reported_product": "Malathion",
+        "source_reported_dose": "2 ml per litre of water",
+        "source_note": "BAMIS lists this for green leafhopper vector management."
+      },
+      {
+        "source_reported_product": "Chlorpyrifos",
+        "source_reported_dose": "2 ml per litre of water",
+        "source_note": "BAMIS lists this for green leafhopper vector management; check current registration and label."
+      }
+    ],
+    "source_name": [
+      "BRRI Rice Profile – Tungro fact sheet",
+      "DAE BAMIS – Diseases Information: Rice"
+    ],
+    "source_urls": [
+      "https://riceprofile.brri.gov.bd/media/documents/file/rogbalai_15910_2021-11-09.pdf",
+      "https://www.bamis.gov.bd/en/diseases/1/all/76/"
+    ],
+    "verified_date": "2026-12-02",
+    "record_completeness": "verified_source_summary",
+    "verification_status": "verified"
+  },
+  {
+    "id": "RICE_DISEASE_005",
+    "crop": "Rice",
+    "crop_bn": "ধান",
+    "disease": "Sheath Rot",
+    "disease_bn": "খোলপচা রোগ",
+    "aliases": [
+      "Sheath rot",
+      "ধানের খোলপচা",
+      "খোল পচা"
+    ],
+    "pathogen": "Fungal disease",
+    "symptoms": [
+      "ধানের খোল ও পাতায় বাদামি বা বেগুনি ধরনের দাগ দেখা যেতে পারে।",
+      "দাগ ধীরে ধীরে বড় হয়; তীব্র অবস্থায় আক্রান্ত খোল ও পাতা শুকিয়ে যেতে পারে।"
+    ],
+    "favorable_conditions": [
+      "উচ্চ তাপমাত্রা ও আর্দ্রতা এবং অতিরিক্ত ইউরিয়া প্রয়োগে রোগের প্রকোপ বাড়তে পারে।"
+    ],
+    "management": [
+      "আক্রান্ত খড়কুটা জমি থেকে সরিয়ে নষ্ট করা।",
+      "সুষম সার ব্যবহার এবং অতিরিক্ত নাইট্রোজেন সার এড়িয়ে চলা।",
+      "পর্যায়ক্রমে জমি শুকানো ও পানি দেওয়া।"
+    ],
+    "pesticide_recommendations": [
+      {
+        "source_reported_product": "BAMIS lists Nativo 75WG / Trooper / Amistar Top 325 SC / Hexaconazole",
+        "source_reported_dose": "Hexaconazole 1 ml per litre of water (as stated on BAMIS page)",
+        "source_note": "BAMIS Rice disease page; verify product-label directions before any practical use."
+      }
+    ],
+    "source_name": [
+      "BRRI Rice Profile – Kholpocha (Sheath Rot) fact sheet",
+      "DAE BAMIS – Diseases Information: Rice"
+    ],
+    "source_urls": [
+      "https://riceprofile.brri.gov.bd/media/documents/file/rogbalai_25105_2021-11-09.pdf",
+      "https://www.bamis.gov.bd/en/diseases/1/all/76/"
+    ],
+    "verified_date": "2026-12-02",
+    "record_completeness": "verified_source_summary",
+    "verification_status": "verified"
+  },
+  {
+    "id": "RICE_DISEASE_006",
+    "crop": "Rice",
+    "crop_bn": "ধান",
+    "disease": "Sheath Blight",
+    "disease_bn": "খোলপোড়া রোগ",
+    "aliases": [
+      "Sheath blight",
+      "ধানের খোলপোড়া",
+      "খোল পোড়া"
+    ],
+    "pathogen": "Fungal disease",
+    "symptoms": [
+      "পাতার খোলের ওপর ছোট, গোলাকার বা অনিয়মিত বাদামি দাগ দেখা যায়; দাগ বড় হয়ে ধূসর কেন্দ্র ও বাদামি কিনারা তৈরি করতে পারে।",
+      "আক্রান্ত খোল ও পাতা শুকিয়ে যেতে পারে; বেশি আক্রমণে গাছের বড় অংশ আক্রান্ত হয়।"
+    ],
+    "favorable_conditions": [
+      "28–32°C তাপমাত্রা, উচ্চ আপেক্ষিক আর্দ্রতা ও মেঘলা আবহাওয়া।"
+    ],
+    "management": [
+      "জমির আইল ও আশপাশের আগাছা পরিষ্কার রাখা।",
+      "পরিমিত ইউরিয়া ও সুষম সার ব্যবহার; জমির পানি ব্যবস্থাপনা ঠিক রাখা।"
+    ],
+    "pesticide_recommendations": [
+      {
+        "source_reported_product": "Hexaconazole",
+        "source_reported_dose": "1 ml per litre of water",
+        "source_note": "BAMIS Rice Boro disease page."
+      },
+      {
+        "source_reported_product": "Tebuconazole (Folicur 250 EC)",
+        "source_reported_dose": "1 ml per litre of water",
+        "source_note": "BAMIS Rice Boro disease page."
+      }
+    ],
+    "source_name": [
+      "BRRI Rice Profile – Kholpora (Sheath Blight) fact sheet",
+      "DAE BAMIS – Rice Boro disease page"
+    ],
+    "source_urls": [
+      "https://riceprofile.brri.gov.bd/media/documents/file/rogbalai_41805_2021-11-09.pdf",
+      "https://www.bamis.gov.bd/en/diseases/1/all/75/"
+    ],
+    "verified_date": "2026-12-02",
+    "record_completeness": "verified_source_summary",
+    "verification_status": "verified"
+  },
+  {
+    "id": "RICE_DISEASE_007",
+    "crop": "Rice",
+    "crop_bn": "ধান",
+    "disease": "Bacterial Leaf Blight",
+    "disease_bn": "পাতাপোড়া রোগ",
+    "aliases": [
+      "Bacterial blight",
+      "BLB",
+      "ধানের পাতাপোড়া",
+      "ব্যাকটেরিয়াজনিত পাতাপোড়া"
+    ],
+    "pathogen": "Bacterial disease",
+    "symptoms": [
+      "চারা বা কুশি অবস্থায় গাছ নেতিয়ে পড়তে পারে; আক্রান্ত গাছ ধীরে ধীরে শুকিয়ে যেতে পারে।",
+      "পাতায় হলুদ বা ফ্যাকাশে রেখা/দাগ তৈরি হয়; দাগ পাতার আগা থেকে নিচের দিকে ছড়াতে পারে।"
+    ],
+    "favorable_conditions": [
+      "28–30°C তাপমাত্রা, 80–90% আপেক্ষিক আর্দ্রতা, মেঘলা আবহাওয়া ও বেশি বৃষ্টিপাত।"
+    ],
+    "management": [
+      "অতিরিক্ত ইউরিয়া প্রয়োগ বন্ধ বা নিয়ন্ত্রণ করা; সুষম সার ব্যবহার।",
+      "পর্যায়ক্রমে জমি ভেজানো ও শুকানোর (AWD) পদ্ধতি অনুসরণ করা।"
+    ],
+    "pesticide_recommendations": [
+      {
+        "source_reported_product": "Thiovit + MOP (potash)",
+        "source_reported_dose": "BRRI leaflet: 60 g Thiovit + 60 g MOP + 20–40 g ZnSO4 in 10 L water for 5 decimals; spray twice, second spray 7 days after first",
+        "source_note": "BRRI technical leaflet; this is a nutrient/sulphur mixture recommendation, not an antibiotic pesticide."
+      }
+    ],
+    "source_name": [
+      "DAE BAMIS – Diseases Information: Rice",
+      "BRRI bacterial blight management leaflet"
+    ],
+    "source_urls": [
+      "https://www.bamis.gov.bd/en/diseases/1/all/76/",
+      "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-brri/2024/12/5195eb03f30b40bda3e59b188069365f.pdf"
+    ],
+    "verified_date": "2026-12-02",
+    "record_completeness": "verified_source_summary",
+    "verification_status": "verified"
+  },
+  {
+    "id": "RICE_DISEASE_008",
+    "crop": "Rice",
+    "crop_bn": "ধান",
+    "disease": "False Smut",
+    "disease_bn": "ফলস স্মাট / লক্ষীর গু",
+    "aliases": [
+      "False smut",
+      "Lakshmi gu",
+      "লক্ষীর গু",
+      "ধানের ফলস স্মাট"
+    ],
+    "pathogen": "Fungal disease",
+    "symptoms": [
+      "BAMIS source lists the disease and its susceptible crop stage; detailed symptom description is not included in this source record."
+    ],
+    "favorable_conditions": [
+      "22–27°C temperature (BAMIS Rice disease page)."
+    ],
+    "management": [
+      "সুষম সার ব্যবস্থাপনা; অতিরিক্ত ইউরিয়া প্রয়োগ এড়িয়ে চলা।"
+    ],
+    "pesticide_recommendations": [],
+    "source_name": [
+      "DAE BAMIS – Diseases Information: Rice",
+      "DAE BAMIS – Diseases Information: Rice Boro"
+    ],
+    "source_urls": [
+      "https://www.bamis.gov.bd/en/diseases/1/all/76/",
+      "https://www.bamis.gov.bd/en/diseases/1/all/75/"
+    ],
+    "verified_date": "2026-12-02",
+    "record_completeness": "partial_symptom_detail",
+    "verification_status": "verified"
+  },
+  {
+    "id": "RICE_DISEASE_009",
+    "crop": "Rice",
+    "crop_bn": "ধান",
+    "disease": "Foot Rot",
+    "disease_bn": "ফুট রট / গোড়া পচা",
+    "aliases": [
+      "Foot rot",
+      "ধানের ফুট রট"
+    ],
+    "pathogen": "Fungal disease (BAMIS disease listing)",
+    "symptoms": [],
+    "favorable_conditions": [
+      "28–30°C temperature, relative humidity above 90%, intermittent rainfall and cloudy weather."
+    ],
+    "management": [
+      "BAMIS lists seed treatment as the management measure."
+    ],
+    "pesticide_recommendations": [
+      {
+        "source_reported_product": "Carboxin (Vitavax-200)",
+        "source_reported_dose": "2.5–3.0 g per kg seed (seed treatment)",
+        "source_note": "Dose and product name transcribed from DAE BAMIS Rice disease page; check current product label."
+      }
+    ],
+    "source_name": [
+      "DAE BAMIS – Diseases Information: Rice"
+    ],
+    "source_urls": [
+      "https://www.bamis.gov.bd/en/diseases/1/all/76/"
+    ],
+    "verified_date": "2026-12-02",
+    "record_completeness": "partial_symptom_detail",
+    "verification_status": "verified"
+  }
+]

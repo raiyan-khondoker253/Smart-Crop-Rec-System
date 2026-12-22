@@ -1,0 +1,68 @@
+[
+  {
+    "id": "DAE_HOME",
+    "category": "official_portal",
+    "title": "Department of Agricultural Extension official portal",
+    "url": "https://dae.gov.bd/",
+    "description": "Official DAE portal. Its home page lists agricultural decision-support links including online fertilizer recommendation, Rice Knowledge Bank and pesticide guidance. This source entry is a directory reference, not an offline copy of the linked services.",
+    "verification_status": "verified",
+    "checked_date": "2026-12-02",
+    "title_bn": "কৃষি সম্প্রসারণ অধিদপ্তর",
+    "keywords_bn": "কৃষি অধিদপ্তর সরকারি ওয়েবসাইট"
+  },
+  {
+    "id": "DAE_CROP_TECHNOLOGY_SOURCE",
+    "category": "crop",
+    "title": "DAE crop and agricultural decision-support entry point",
+    "url": "https://dae.gov.bd/",
+    "description": "Use the official portal to locate crop production technology and the Rice Knowledge Bank. Crop-specific documents must be downloaded and checked before being converted into offline crop records.",
+    "verification_status": "verified",
+    "checked_date": "2026-12-02",
+    "title_bn": "ফসল উৎপাদন প্রযুক্তি",
+    "keywords_bn": "ফসল কৃষি প্রযুক্তি ধান রাইস নলেজ ব্যাংক"
+  },
+  {
+    "id": "DAE_DISEASE_PLANT_PROTECTION",
+    "category": "disease",
+    "title": "Plant Protection Wing",
+    "url": "https://dae.gov.bd/pages/static-pages/6922e120933eb65569e2a633",
+    "description": "DAE describes responsibilities including crop disease and pest protection, technical advice, integrated pest management, pesticide registration, licensing and quality control. The page lists crop disease-management resources; individual documents must be checked before creating disease records.",
+    "verification_status": "verified",
+    "checked_date": "2026-12-02",
+    "title_bn": "রোগবালাই ও উদ্ভিদ সংরক্ষণ",
+    "keywords_bn": "ফসলের রোগ পোকামাকড় বালাই ব্যবস্থাপনা"
+  },
+  {
+    "id": "DAE_FERTILIZER_SOURCE",
+    "category": "fertilizer",
+    "title": "Online fertilizer recommendation entry point",
+    "url": "https://dae.gov.bd/",
+    "description": "The DAE portal lists an online fertilizer recommendation service. This record only identifies the official entry point; it does not contain crop-specific fertilizer rates. Import dated official recommendations before offering numerical doses offline.",
+    "verification_status": "verified",
+    "checked_date": "2026-12-02",
+    "title_bn": "অনলাইন সার সুপারিশ",
+    "keywords_bn": "সার সারের পরামর্শ"
+  },
+  {
+    "id": "DAE_REGISTERED_PESTICIDES",
+    "category": "pesticide",
+    "title": "Registered pesticides files",
+    "url": "https://dae.gov.bd/pages/files/6922da2a933eb65569e02d1e",
+    "description": "DAE file page for registered agricultural pesticides and registered bio-pesticides. Download the latest official files and check their effective/publication dates and product labels before importing product records. An old list must not be treated as current registration proof.",
+    "verification_status": "verified",
+    "checked_date": "2026-12-02",
+    "title_bn": "নিবন্ধিত বালাইনাশক",
+    "keywords_bn": "কীটনাশক পেস্টিসাইড বালাইনাশক"
+  },
+  {
+    "id": "DAE_OFFICERS",
+    "category": "office",
+    "title": "DAE officers directory",
+    "url": "https://dae.gov.bd/pages/officers",
+    "description": "Official officers directory. Names, roles and contact details are changeable; capture a dated snapshot and verify before storing them for offline use.",
+    "verification_status": "verified",
+    "checked_date": "2026-12-02",
+    "title_bn": "কর্মকর্তা ও অফিস ডিরেক্টরি",
+    "keywords_bn": "কৃষি কর্মকর্তা অফিস ঠিকানা যোগাযোগ"
+  }
+]

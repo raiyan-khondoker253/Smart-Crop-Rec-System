@@ -1,0 +1,245 @@
+[
+  {
+    "id": "FERT_RICE_BORO",
+    "profile_id": "RICE_BORO",
+    "crop": "Rice (Boro)",
+    "quality": "published_reference",
+    "unit": "kg/ha",
+    "products": {
+      "Urea": [
+        272,
+        272
+      ],
+      "TSP": [
+        90,
+        90
+      ],
+      "MoP": [
+        106,
+        106
+      ],
+      "Gypsum": [
+        76,
+        76
+      ],
+      "Zinc sulphate": [
+        7.6,
+        7.6
+      ]
+    },
+    "schedule": [
+      {
+        "timing": "Final land preparation (basal)",
+        "products": [
+          "TSP",
+          "MoP",
+          "Gypsum",
+          "Zinc sulphate"
+        ],
+        "share": "all"
+      },
+      {
+        "timing": "Top-dressing in three splits after transplanting",
+        "products": [
+          "Urea"
+        ],
+        "share": "1/3 each"
+      }
+    ],
+    "source": "BRRI (2011) general recommendation as cited in Bangladesh J. Agriculturist / banglajol AGRIC 15236 (BRRI dhan47 nutrient-omission study).",
+    "source_url": "https://banglajol.info/index.php/AGRIC/article/view/15236",
+    "note": "Other published studies use different 'recommended' Boro doses (e.g. urea 250, TSP 75, MoP 100, gypsum 75, ZnSO4 7 kg/ha for BRRI dhan28). Soil-test based doses from SRDI/DAE are always preferable."
+  },
+  {
+    "id": "FERT_RICE_AMAN",
+    "profile_id": "RICE_AMAN",
+    "crop": "Rice (T. Aman)",
+    "quality": "published_reference",
+    "unit": "kg/ha",
+    "products": {
+      "Urea": [
+        150,
+        160
+      ],
+      "TSP": [
+        65,
+        110
+      ],
+      "MoP": [
+        70,
+        90
+      ],
+      "Gypsum": [
+        60,
+        70
+      ],
+      "Zinc sulphate": [
+        5,
+        10
+      ]
+    },
+    "schedule": [
+      {
+        "timing": "Final land preparation (basal)",
+        "products": [
+          "TSP",
+          "MoP",
+          "Gypsum",
+          "Zinc sulphate"
+        ],
+        "share": "all"
+      },
+      {
+        "timing": "Top-dressing in splits after transplanting",
+        "products": [
+          "Urea"
+        ],
+        "share": "splits"
+      }
+    ],
+    "source": "Range spans the 'recommended dose' used in two published T. Aman studies: Ali, Sarkar & Paul (2018) and Sarker et al. (2021), via AGRIS/FAO.",
+    "source_url": "https://agris.fao.org/search/en/records/65eadef8e40cd00f2527b69f",
+    "note": "Ranges reflect different studies and varieties, not a single official table."
+  },
+  {
+    "id": "FERT_POTATO",
+    "profile_id": "POTATO",
+    "crop": "Potato",
+    "quality": "published_reference",
+    "unit": "kg/ha",
+    "products": {
+      "Urea": [
+        220,
+        250
+      ],
+      "TSP": [
+        120,
+        150
+      ],
+      "MoP": [
+        220,
+        250
+      ],
+      "Gypsum": [
+        100,
+        120
+      ],
+      "Zinc sulphate": [
+        8,
+        10
+      ],
+      "Boron fertilizer (as stated in source)": [
+        8,
+        10
+      ],
+      "Cow dung (tonnes/ha)": [
+        8,
+        10
+      ]
+    },
+    "schedule": [
+      {
+        "timing": "Final land preparation (basal)",
+        "products": [
+          "Cow dung",
+          "TSP",
+          "MoP",
+          "Gypsum",
+          "Zinc sulphate",
+          "Boron",
+          "Urea (half)"
+        ],
+        "share": "all; urea half"
+      },
+      {
+        "timing": "32-35 days after planting, with earthing up",
+        "products": [
+          "Urea"
+        ],
+        "share": "remaining half"
+      }
+    ],
+    "source": "BARI recommended practice as tabulated in Bangladesh J. Agril. Res. (banglajol BJAR 20145, potato technology adoption study).",
+    "source_url": "https://banglajol.info/index.php/BJAR/article/view/20145",
+    "note": "A 2025 BARI-related news report cites higher ranges (urea 250-300, TSP 150-200, MOP 250-300, gypsum 100-150 kg/ha). Doses vary by variety and soil test."
+  },
+  {
+    "id": "FERT_MUSTARD",
+    "profile_id": "MUSTARD",
+    "crop": "Mustard",
+    "quality": "published_reference",
+    "unit": "kg/ha",
+    "products": {
+      "Urea": [
+        250,
+        300
+      ],
+      "TSP": [
+        170,
+        180
+      ],
+      "MoP": [
+        85,
+        100
+      ],
+      "Gypsum": [
+        150,
+        180
+      ],
+      "Zinc sulphate": [
+        5,
+        7
+      ],
+      "Boric acid / Borax": [
+        10,
+        15
+      ]
+    },
+    "schedule": [
+      {
+        "timing": "Final land preparation (basal)",
+        "products": [
+          "Urea (half)",
+          "TSP",
+          "MoP",
+          "Gypsum",
+          "Zinc sulphate",
+          "Boric acid"
+        ],
+        "share": "all; urea half"
+      },
+      {
+        "timing": "About 30 days after sowing",
+        "products": [
+          "Urea"
+        ],
+        "share": "remaining half"
+      }
+    ],
+    "source": "Course material citing BARI dose table for Sonali Sarisha / BARI Sarisha-6, -7, -8 (lower-confidence secondary source; Scribd document 667625304). Tori-7/Rai-5 group: urea 200-250, TSP 150-170, MoP 70-85, gypsum 120-150, ZnSO4 4-5, boric acid 10-15 kg/ha.",
+    "source_url": "https://www.scribd.com/document/667625304/Mustard",
+    "note": "Secondary source - confirm against BARI Krishi Projukti Hatboi before use."
+  },
+  {
+    "id": "FERT_WHEAT",
+    "profile_id": "WHEAT",
+    "crop": "Wheat",
+    "quality": "conflicting",
+    "unit": "kg/ha",
+    "products": {},
+    "conflicting_values": [
+      "Urea 220, TSP 157, MoP 110 kg/ha (field study, Agriculture & Environmental Science Academy 2025)",
+      "Urea 200, TSP 160, MoP 40, Gypsum 120 kg/ha described as 100% recommended dose (J. Agrofor. Environ. study, Mahabub et al.)"
+    ],
+    "schedule": [
+      {
+        "timing": "Commonly: P, K, S basal; urea split basal + top-dress after CRI irrigation",
+        "products": [],
+        "share": "-"
+      }
+    ],
+    "source": "Two published studies give materially different 'recommended' doses.",
+    "source_url": "",
+    "note": "Because sources disagree, the app shows no single wheat dose. Use the DAE online fertilizer recommendation or BWMRI guidance."
+  }
+]
